@@ -1,5 +1,144 @@
 [
   {
+    "id": "sk-nike-shox-tl-plaid-black-black-tough-red-yellow-ochre",
+    "slug": "nike-shox-tl-plaid-black-black-tough-red-yellow-ochre",
+    "brand": "Nike",
+    "model": "Shox Tl Plaid",
+    "colorway": "Black / Black / Tough Red / Yellow Ochre",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#c2362f",
+      "#d9b441"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_c65cb9fc-8bda-44f0-9a2e-c86b829fa91c.png?v=1795163305",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_00ee2c6d-fa36-4066-b1ff-d87541326cff.png?v=1795163306",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_78cf60a1-a5d9-4b22-b893-9ee33e30b718.png?v=1795163306"
+    ],
+    "description": "The Nike Shox TL takes mechanical cushioning to the next level. A recrafted version of the 2003 icon, it features bold textiles in the upper and full-length Nike Shox technology for optimal impact absorption and a bold look on the streets. ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 15995,
+        "url": "https://www.superkicks.in/products/nike-shox-tl-plaid-black-black-tough-red-yellow-ochre",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Shox%20Tl%20Plaid%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Shox%20Tl%20Plaid%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Shox%20Tl%20Plaid%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Shox%20Tl%20Plaid%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Shox%20Tl%20Plaid%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-adidas-hyperboost-ephr-lt-brown-dark-brown-core-black",
+    "slug": "adidas-hyperboost-ephr-lt-brown-dark-brown-core-black",
+    "brand": "adidas",
+    "model": "Hyperboost Ephr Lt",
+    "colorway": "Brown / Dark Brown / Core Black",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#6b4a2f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/LC0512_01_side_f409b0e7-12a5-418c-adff-870af34aa102.jpg?v=1795779366",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/LC0512_02_top_3ec453aa-53f5-4e62-bc2a-d97aa4c0b7b7.jpg?v=1795779366",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/LC0512_07_pair_4a5ace3e-d863-4181-b95e-24a91fad2543.jpg?v=1795779366"
+    ],
+    "description": "Look to the future with confidence in the Hyperboost EPHR LT Shoes. Designed for those who move between worlds, these shoes combine a clean, modern silhouette with advanced adidas innovation, offering a new perspective on streetwear. The mo",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 15999,
+        "url": "https://www.superkicks.in/products/adidas-hyperboost-ephr-lt-brown-dark-brown-core-black",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
+      }
+    ]
+  },
+  {
     "id": "sk-adidas-originals-anthony-edwards-3-marvel-ant-man-core-black-lucid-red-iron-metallic",
     "slug": "adidas-originals-anthony-edwards-3-marvel-ant-man-core-black-lucid-red-iron-metallic",
     "brand": "adidas",
@@ -488,10 +627,9 @@
         "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-black-egret-black",
         "inStock": true,
         "sizes": [
-          "4",
-          "6"
+          "4"
         ],
-        "fetchedAt": "2026-11-28T11:03:29.526Z"
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
       },
       {
         "retailerId": "amazon",
@@ -2634,11 +2772,9 @@
         "retailerId": "superkicks",
         "price": 10295,
         "url": "https://www.superkicks.in/products/nike-sb-air-force-1-navy-black-navy",
-        "inStock": true,
-        "sizes": [
-          "10"
-        ],
-        "fetchedAt": "2026-11-28T11:03:29.526Z"
+        "inStock": false,
+        "sizes": [],
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
       },
       {
         "retailerId": "nike",
@@ -4505,11 +4641,10 @@
           "7",
           "8",
           "9",
-          "10",
           "11",
           "12"
         ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
+        "fetchedAt": "2026-11-29T11:12:03.895Z"
       },
       {
         "retailerId": "nike",
@@ -6136,131 +6271,6 @@
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-01T09:52:09.759Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-pw-adistar-jellyfish-white-white-white",
-    "slug": "adidas-pw-adistar-jellyfish-white-white-white",
-    "brand": "adidas",
-    "model": "Pw Adistar Jellyfish",
-    "colorway": "White / White / White",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#161616"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_a89b174d-7ba0-452d-8fb0-9a0f2946fc08.jpg?v=1785830821",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/7_ffad1819-f475-47b5-af37-16119b64f00c.jpg?v=1785830821",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_df784456-2eb0-442a-b29a-f3b0ff15d9b0.jpg?v=1785830821"
-    ],
-    "description": "PW Adistar Jellyfish Shoes The newest release from adidas Originals by Pharrell Williams.",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 29999,
-        "url": "https://www.superkicks.in/products/adidas-pw-adistar-jellyfish-white-white-white",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-10-31T09:01:47.305Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Pw%20Adistar%20Jellyfish%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-10-30T09:15:10.301Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Pw%20Adistar%20Jellyfish%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-10-30T09:15:10.301Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-10-30T09:15:10.301Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Pw%20Adistar%20Jellyfish%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-10-30T09:15:10.301Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-10-30T09:15:10.301Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-new-balance-2010-sport-green-wakame",
-    "slug": "new-balance-2010-sport-green-wakame",
-    "brand": "New Balance",
-    "model": "2010",
-    "colorway": "Sport Green / Wakame",
-    "category": "Lifestyle",
-    "palette": [
-      "#2f6f4e",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_f3db7bf0-75c9-4989-b326-edd4c8164d18.jpg?v=1793188504",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_3a10e9e1-e3b8-4a70-a3f7-f8a2016b6980.jpg?v=1793188504",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_88338575-3bab-4323-b0ce-8e96ab0d1016.jpg?v=1793188504"
-    ],
-    "description": "The ABZORB 2010 combines the excitement of a progressive, all-new style with a sense of the familiar. The segmented ABZORB sole unit, a signature feature of several 2000s-era fan favorites, features more expansive proportions, becoming the ",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 16999,
-        "url": "https://www.superkicks.in/products/new-balance-2010-sport-green-wakame",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-10-29T09:04:16.345Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=New%20Balance%202010%20Sport%20Green",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-10-29T09:04:16.345Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=New%20Balance%202010%20Sport%20Green",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-10-29T09:04:16.345Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=New%20Balance%202010%20Sport%20Green",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-10-29T09:04:16.345Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=New%20Balance%202010%20Sport%20Green",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-10-29T09:04:16.345Z"
       }
     ]
   }
