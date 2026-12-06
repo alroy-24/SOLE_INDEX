@@ -1161,10 +1161,9 @@
           "7",
           "8",
           "9",
-          "10",
-          "11"
+          "10"
         ],
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
+        "fetchedAt": "2026-12-06T11:06:41.298Z"
       },
       {
         "retailerId": "adidas",
@@ -3766,11 +3765,9 @@
         "retailerId": "superkicks",
         "price": 10295,
         "url": "https://www.superkicks.in/products/nike-sb-air-force-1-navy-black-navy",
-        "inStock": true,
-        "sizes": [
-          "10"
-        ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
+        "inStock": false,
+        "sizes": [],
+        "fetchedAt": "2026-12-06T11:06:41.298Z"
       },
       {
         "retailerId": "nike",
@@ -5702,10 +5699,9 @@
         "inStock": true,
         "sizes": [
           "3",
-          "4",
-          "6"
+          "4"
         ],
-        "fetchedAt": "2026-11-26T11:40:12.173Z"
+        "fetchedAt": "2026-12-06T11:06:41.298Z"
       },
       {
         "retailerId": "nike",
