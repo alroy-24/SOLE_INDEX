@@ -1,5 +1,212 @@
 [
   {
+    "id": "sk-jordan-jordan-4-retro-og-td-black-white-rust-pink",
+    "slug": "jordan-jordan-4-retro-og-td-black-white-rust-pink",
+    "brand": "Jordan",
+    "model": "Jordan 4 Retro OG (Td)",
+    "colorway": "Black / White / Rust Pink",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#e093a6"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_IV4006-001-PHSRH001-4X5.webp?v=1796626476",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_IV4006-001-PHCFH001-4X5.webp?v=1796626477",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_IV4006-001-PHCTH001-4X5.webp?v=1796626477"
+    ],
+    "description": "These Jordan 4s preserve all of the shoe's iconic details—like the tongue and floating eyelets, as well as premium leather and textiles. They feel just as fresh as they did in '89, bringing classic kicks to a new generation of sneakerheads.",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 5695,
+        "url": "https://www.superkicks.in/products/jordan-jordan-4-retro-og-td-black-white-rust-pink",
+        "inStock": true,
+        "sizes": [
+          "6.5",
+          "7.5",
+          "8.5",
+          "9.5"
+        ],
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Jordan%204%20Retro%20OG%20(Td)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Jordan%204%20Retro%20OG%20(Td)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Jordan%204%20Retro%20OG%20(Td)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Jordan%204%20Retro%20OG%20(Td)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Jordan%204%20Retro%20OG%20(Td)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-jordan-jordan-4-retro-og-ps-black-white-rust-pink",
+    "slug": "jordan-jordan-4-retro-og-ps-black-white-rust-pink",
+    "brand": "Jordan",
+    "model": "Jordan 4 Retro OG (Ps)",
+    "colorway": "Black / White / Rust Pink",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#e093a6"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_IV4003-001-PHSRH001-4X5.webp?v=1796625803",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_IV4003-001-PHCTH001-4X5.webp?v=1796625803",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_IV4003-001-PHCFH001-4X5.webp?v=1796625803"
+    ],
+    "description": "These Jordan 4s preserve all of the shoe's iconic details—like the tongue and floating eyelets, as well as premium leather and textiles. They feel just as fresh as they did in '89, bringing classic kicks to a new generation of sneakerheads.",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 6995,
+        "url": "https://www.superkicks.in/products/jordan-jordan-4-retro-og-ps-black-white-rust-pink",
+        "inStock": true,
+        "sizes": [
+          "13",
+          "1",
+          "2"
+        ],
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Jordan%204%20Retro%20OG%20(Ps)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Jordan%204%20Retro%20OG%20(Ps)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Jordan%204%20Retro%20OG%20(Ps)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Jordan%204%20Retro%20OG%20(Ps)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Jordan%204%20Retro%20OG%20(Ps)%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-adidas-anthony-edwards-3-marvel-doctor-doom-silver-metallic-team-dark-green-core-black",
+    "slug": "adidas-anthony-edwards-3-marvel-doctor-doom-silver-metallic-team-dark-green-core-black",
+    "brand": "adidas",
+    "model": "Anthony Edwards 3 Marvel Doctor Doom",
+    "colorway": "Silver Metallic / Team Dark Green / Core Black",
+    "category": "Basketball",
+    "palette": [
+      "#161616",
+      "#9b9b94",
+      "#2f6f4e"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_Anthony_Edwards_3_Marvel_Doctor_Doom_Silver_HP4158_01_00_standard.webp?v=1796627575",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_21_Anthony_Edwards_3_Marvel_Doctor_Doom_Silver_HP4158_02_standard.webp?v=1796627575",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_23_Anthony_Edwards_3_Marvel_Doctor_Doom_Silver_HP4158_04_standard.webp?v=1796627575"
+    ],
+    "description": "The Anthony Edwards 3 - Doctor Doom shoes bring a bold edge to basketball style. Built to support quick cuts and sharp changes of direction, these shoes bring innovation and flair. LightstrikePro technology provides lightweight cushioning, ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 14999,
+        "url": "https://www.superkicks.in/products/adidas-anthony-edwards-3-marvel-doctor-doom-silver-metallic-team-dark-green-core-black",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20Anthony%20Edwards%203%20Marvel%20Doctor%20Doom%20Silver%20Metallic",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20Anthony%20Edwards%203%20Marvel%20Doctor%20Doom%20Silver%20Metallic",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20Anthony%20Edwards%203%20Marvel%20Doctor%20Doom%20Silver%20Metallic",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20Anthony%20Edwards%203%20Marvel%20Doctor%20Doom%20Silver%20Metallic",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20Anthony%20Edwards%203%20Marvel%20Doctor%20Doom%20Silver%20Metallic",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
+      }
+    ]
+  },
+  {
     "id": "sk-adidas-adizero-evo-sl-laceless-lightstrikepro-alumina-supplier-colour-charcoal",
     "slug": "adidas-adizero-evo-sl-laceless-lightstrikepro-alumina-supplier-colour-charcoal",
     "brand": "adidas",
@@ -816,14 +1023,10 @@
         "url": "https://www.superkicks.in/products/jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
         "inStock": true,
         "sizes": [
-          "7",
           "8",
-          "9",
-          "10",
-          "11",
-          "12"
+          "9"
         ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
       },
       {
         "retailerId": "nike",
@@ -2571,11 +2774,9 @@
         "retailerId": "superkicks",
         "price": 19995,
         "url": "https://www.superkicks.in/products/jordan-air-jordan-4-retro-og-bred-black-fire-red-cement-grey-summit-white",
-        "inStock": true,
-        "sizes": [
-          "7"
-        ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
+        "inStock": false,
+        "sizes": [],
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
       },
       {
         "retailerId": "nike",
@@ -4763,10 +4964,9 @@
           "7",
           "8",
           "9",
-          "10",
-          "11"
+          "10"
         ],
-        "fetchedAt": "2026-11-08T09:40:28.352Z"
+        "fetchedAt": "2026-12-08T13:46:19.931Z"
       },
       {
         "retailerId": "amazon",
@@ -6101,180 +6301,6 @@
       {
         "retailerId": "vnv",
         "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Rusted%20Bolt",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-all-star-throwback-creeping-forest-red-egret",
-    "slug": "converse-chuck-taylor-all-star-throwback-creeping-forest-red-egret",
-    "brand": "Converse",
-    "model": "Chuck Taylor All Star Throwback",
-    "colorway": "Creeping Forest / Red / Egret",
-    "category": "Lifestyle",
-    "palette": [
-      "#c2362f",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_d3f4f002-4615-4dbf-b3f0-f229d8410ff8.jpg?v=1793713913",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_be717f86-d7da-4082-a7d4-817ef1be5930.jpg?v=1793713913",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_6db6b4a4-4012-457f-835d-fd4a41d23582.jpg?v=1793713913"
-    ],
-    "description": "Born on the basketball court. Made into a cultural icon by you. The Chuck Taylor Throwback rewinds to the '90s, when Chucks ruled the blacktop, the skate park, and the stage. Remastered with oversized and offset details to give you the impe",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 5299,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-throwback-creeping-forest-red-egret",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Creeping%20Forest",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Creeping%20Forest",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Creeping%20Forest",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Creeping%20Forest",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-70-dia-de-muertos-classic-ecru-classic-ecru",
-    "slug": "converse-chuck-70-dia-de-muertos-classic-ecru-classic-ecru",
-    "brand": "Converse",
-    "model": "Chuck 70 Dia De Muertos",
-    "colorway": "Classic Ecru / Classic Ecru",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_de4a24e6-a7f0-4017-a708-ccf42082ae67.jpg?v=1793713801",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_190c005b-4ac6-4539-97a9-84cf18558b43.jpg?v=1793713801",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_f85cf419-89e2-4c39-a2dc-43fdc85bdfca.jpg?v=1793713800"
-    ],
-    "description": "The Chuck 70 celebrates Dia de Muertos with vibrant details inspired by traditions that honor and welcome back loved ones. Premium canvas and optimal underfoot comfort help keep the celebration going. Premium canvas upper with screen printe",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 7499,
-        "url": "https://www.superkicks.in/products/converse-chuck-70-dia-de-muertos-classic-ecru-classic-ecru",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-11-18T10:51:26.912Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%2070%20Dia%20De%20Muertos%20Classic%20Ecru",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%2070%20Dia%20De%20Muertos%20Classic%20Ecru",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%2070%20Dia%20De%20Muertos%20Classic%20Ecru",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%2070%20Dia%20De%20Muertos%20Classic%20Ecru",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-all-star-throwback-flecked-laces-dark-root-dark-root",
-    "slug": "converse-chuck-taylor-all-star-throwback-flecked-laces-dark-root-dark-root",
-    "brand": "Converse",
-    "model": "Chuck Taylor All Star Throwback Flecked Laces",
-    "colorway": "Dark Root / Dark Root",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_7df33641-c9b7-491d-bf7e-e16afebc27d7.jpg?v=1793713725",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_df07af90-10eb-461e-8307-6c1a2e2edf63.jpg?v=1793713725",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_34b6a63e-1433-4e0a-b7d1-996d5882f1b9.jpg?v=1793713725"
-    ],
-    "description": "An iconic Chuck Taylor silhouette takes on utility-inspired style. Heavyweight canvas and ultra-wide hiking laces make for an outdoorsy look with none of the bulk. Toothy canvas upper for a rugged look and feel OrthoLite cushioning helps pr",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 6499,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-throwback-flecked-laces-dark-root-dark-root",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Flecked%20Laces%20Dark%20Root",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Flecked%20Laces%20Dark%20Root",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Flecked%20Laces%20Dark%20Root",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Flecked%20Laces%20Dark%20Root",
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-05T10:00:16.243Z"
