@@ -1,5 +1,210 @@
 [
   {
+    "id": "sk-nike-vomero-plus-white-metallic-silver-bleached-lilac",
+    "slug": "nike-vomero-plus-white-metallic-silver-bleached-lilac",
+    "brand": "Nike",
+    "model": "Vomero Plus",
+    "colorway": "White / Metallic Silver / Bleached Lilac",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_HV8154-110-PHSRH001-4X5.webp?v=1796637010",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_13_HV8154-110-PHCTH001-4X5.webp?v=1796637010",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_HV8154-110-PHCFH001-4X5.webp?v=1796637010"
+    ],
+    "description": "A tall stack of responsive, light foam offers next-level cushioning. Take maximum cushioning to the next level with the Vomero Plus. It provides an ultra-comfortable ride for every day runs thanks to a mountainous stack of full-length ZoomX",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 15295,
+        "url": "https://www.superkicks.in/products/nike-vomero-plus-white-metallic-silver-bleached-lilac",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6"
+        ],
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Vomero%20Plus%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Vomero%20Plus%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Vomero%20Plus%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Vomero%20Plus%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Vomero%20Plus%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-adidas-pw-adistar-jellyfish-auburn-timber-yellow",
+    "slug": "adidas-pw-adistar-jellyfish-auburn-timber-yellow",
+    "brand": "adidas",
+    "model": "Pw Adistar Jellyfish",
+    "colorway": "Auburn / Timber / Yellow",
+    "category": "Lifestyle",
+    "palette": [
+      "#d9b441",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/25_d45b842f-f903-4048-b22f-7b38224eaf38.jpg?v=1788180811",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_6a3c9531-ef7f-48e3-8afc-b7549ed843e0.jpg?v=1788180811",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_b236773f-5ef8-44e9-9ec5-ff0a726f408f.jpg?v=1788180811"
+    ],
+    "description": "The Pharrell x adidas VIRGINIA Adistar Jellyfish “Auburn Timber” pairs a layered auburn mesh upper with organic overlays, electric yellow accents and a sculptural cage design. An oversized midsole with adidas Torsion technology adds stabili",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 29999,
+        "url": "https://www.superkicks.in/products/adidas-pw-adistar-jellyfish-auburn-timber-yellow",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Auburn",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20Pw%20Adistar%20Jellyfish%20Auburn",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Auburn",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20Pw%20Adistar%20Jellyfish%20Auburn",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Auburn",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
+    "slug": "adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
+    "brand": "adidas",
+    "model": "Pw Adistar Jellyfish",
+    "colorway": "Dark Brown / Frozen Green",
+    "category": "Lifestyle",
+    "palette": [
+      "#2f6f4e",
+      "#6b4a2f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_df25837f-1c30-42af-a6b3-27191eb594b6.jpg?v=1788180697",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_acbff376-3679-4260-9276-7fe04b0c5820.jpg?v=1788180697",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_45cc41fe-13b0-4cd6-8041-dbf0c94b453f.jpg?v=1788180697"
+    ],
+    "description": "The Pharrell x adidas Adistar Jellyfish continues to build momentum. After earlier pairs like the clean white version and the more recent “Crystal Sand” look, the next colorway is now set to arrive in Dark Brown/Frozen Green . This new “Fro",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 29999,
+        "url": "https://www.superkicks.in/products/adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      }
+    ]
+  },
+  {
     "id": "sk-jordan-jordan-4-retro-og-td-black-white-rust-pink",
     "slug": "jordan-jordan-4-retro-og-td-black-white-rust-pink",
     "brand": "Jordan",
@@ -1023,10 +1228,9 @@
         "url": "https://www.superkicks.in/products/jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
         "inStock": true,
         "sizes": [
-          "8",
-          "9"
+          "8"
         ],
-        "fetchedAt": "2026-12-08T13:46:19.931Z"
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "nike",
@@ -2433,10 +2637,13 @@
         "inStock": true,
         "sizes": [
           "6",
+          "8",
+          "9",
           "10",
+          "11",
           "12"
         ],
-        "fetchedAt": "2026-12-07T12:20:26.308Z"
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "nike",
@@ -2774,9 +2981,14 @@
         "retailerId": "superkicks",
         "price": 19995,
         "url": "https://www.superkicks.in/products/jordan-air-jordan-4-retro-og-bred-black-fire-red-cement-grey-summit-white",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-12-08T13:46:19.931Z"
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "nike",
@@ -2840,9 +3052,12 @@
         "inStock": true,
         "sizes": [
           "7",
+          "8",
+          "9",
+          "10",
           "11"
         ],
-        "fetchedAt": "2026-11-22T10:28:45.422Z"
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "amazon",
@@ -2898,9 +3113,13 @@
         "url": "https://www.superkicks.in/products/converse-converse-x-haven-chuck-70-bungee-cord-cloud-dancer-black",
         "inStock": true,
         "sizes": [
-          "7"
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
         ],
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "amazon",
@@ -3024,6 +3243,7 @@
         "url": "https://www.superkicks.in/products/nike-air-force-1-07-lv8-dark-team-red-black-white",
         "inStock": true,
         "sizes": [
+          "6",
           "7",
           "8",
           "9",
@@ -3031,7 +3251,7 @@
           "11",
           "12"
         ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "nike",
@@ -3902,9 +4122,10 @@
           "7",
           "8",
           "9",
-          "10"
+          "10",
+          "11"
         ],
-        "fetchedAt": "2026-12-04T03:41:52.339Z"
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "nike",
@@ -3965,9 +4186,11 @@
         "retailerId": "superkicks",
         "price": 10295,
         "url": "https://www.superkicks.in/products/nike-sb-air-force-1-navy-black-navy",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-12-06T11:06:41.298Z"
+        "inStock": true,
+        "sizes": [
+          "11"
+        ],
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "nike",
@@ -4964,9 +5187,10 @@
           "7",
           "8",
           "9",
-          "10"
+          "10",
+          "11"
         ],
-        "fetchedAt": "2026-12-08T13:46:19.931Z"
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "amazon",
@@ -5086,11 +5310,12 @@
         "inStock": true,
         "sizes": [
           "7",
+          "8",
           "9",
           "10",
           "11"
         ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
       },
       {
         "retailerId": "amazon",
@@ -6115,192 +6340,6 @@
       {
         "retailerId": "vnv",
         "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%2070%20Dia%20De%20Muertos%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-lo-shadow-purple-new-found-bloom-egret",
-    "slug": "converse-chuck-taylor-lo-shadow-purple-new-found-bloom-egret",
-    "brand": "Converse",
-    "model": "Chuck Taylor Lo",
-    "colorway": "Shadow Purple / New Found Bloom / Egret",
-    "category": "Lifestyle",
-    "palette": [
-      "#6b4a8a",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_3f374ae8-13d9-434d-ba94-63dd68d59cdf.jpg?v=1793714420",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_97504c17-b449-4c4d-92a2-e7ba86509136.jpg?v=1793714420",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_65e7298c-3515-4a55-8111-91ba45acafd0.jpg?v=1793714420"
-    ],
-    "description": "Looking Great Never Felt So Good. These Streamlined Suede Sneakers Pair The Clean, Classic Look You Love With Incognito Cushioning And Fresh Color Combos. Premium Suede Upper And Full-Grain Leather Heel Collar For A Timeless Look And Feel H",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 5999,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-lo-shadow-purple-new-found-bloom-egret",
-        "inStock": true,
-        "sizes": [
-          "3",
-          "4",
-          "5",
-          "6",
-          "7"
-        ],
-        "fetchedAt": "2026-11-06T10:03:57.441Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20Lo%20Shadow%20Purple",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Shadow%20Purple",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20Lo%20Shadow%20Purple",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Shadow%20Purple",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-lo-metallic-leather-utility-sunflower-egret-white",
-    "slug": "converse-chuck-taylor-lo-metallic-leather-utility-sunflower-egret-white",
-    "brand": "Converse",
-    "model": "Chuck Taylor Lo Metallic Leather",
-    "colorway": "Utility Sunflower / Egret / White",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#161616"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_4e02ee1b-9303-436a-84c4-63713f64bf2a.jpg?v=1793714265",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_e23d3bef-cda4-481d-a1b7-7669f3ef42d0.jpg?v=1793714265",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_cb34cb52-6e65-45c0-866f-c3078bc74559.jpg?v=1793714265"
-    ],
-    "description": "Whether you're catching rays in the sun or casting light on the dance floor, metallic Chuck Taylors never go unnoticed. Full-grain, metallic leather for a luxe look and feel Hidden lightweight foam midsole and OrthoLite sockliner help provi",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 6999,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-lo-metallic-leather-utility-sunflower-egret-white",
-        "inStock": true,
-        "sizes": [
-          "3",
-          "4",
-          "5",
-          "6",
-          "7"
-        ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20Lo%20Metallic%20Leather%20Utility%20Sunflower",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Metallic%20Leather%20Utility%20Sunflower",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20Lo%20Metallic%20Leather%20Utility%20Sunflower",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Metallic%20Leather%20Utility%20Sunflower",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-lo-premium-leather-rusted-bolt-black-light-brown",
-    "slug": "converse-chuck-taylor-lo-premium-leather-rusted-bolt-black-light-brown",
-    "brand": "Converse",
-    "model": "Chuck Taylor Lo Premium Leather",
-    "colorway": "Rusted Bolt / Black / Light Brown",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#d8702f",
-      "#6b4a2f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_a75c3c1e-16d2-4939-aa76-a6b18ae97255.jpg?v=1793714148",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_791cd8d6-2b64-442c-9aa7-7deb3bfdf787.jpg?v=1793714148",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_745c3015-4500-4c61-a3c4-153ea62dbfd6.jpg?v=1793714148"
-    ],
-    "description": "These premium leather sneakers pair a sleek silhouette and incognito cushioning with a pre-scuffed vibe that looks authentically worn in from the first wear. Burnished premium leather for a luxe look and feel with EVA Foam Sockliner provide",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 6999,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-lo-premium-leather-rusted-bolt-black-light-brown",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "11"
-        ],
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Rusted%20Bolt",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Rusted%20Bolt",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Rusted%20Bolt",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Rusted%20Bolt",
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-05T10:00:16.243Z"
