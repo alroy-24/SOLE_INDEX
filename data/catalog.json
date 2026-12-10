@@ -1,5 +1,138 @@
 [
   {
+    "id": "sk-adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
+    "slug": "adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
+    "brand": "adidas",
+    "model": "Pw Adistar Jellyfish",
+    "colorway": "Dark Brown / Frozen Green",
+    "category": "Lifestyle",
+    "palette": [
+      "#2f6f4e",
+      "#6b4a2f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_df25837f-1c30-42af-a6b3-27191eb594b6.jpg?v=1788180697",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_acbff376-3679-4260-9276-7fe04b0c5820.jpg?v=1788180697",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_45cc41fe-13b0-4cd6-8041-dbf0c94b453f.jpg?v=1788180697"
+    ],
+    "description": "The Pharrell x adidas Adistar Jellyfish continues to build momentum. After earlier pairs like the clean white version and the more recent “Crystal Sand” look, the next colorway is now set to arrive in Dark Brown/Frozen Green . This new “Fro",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 29999,
+        "url": "https://www.superkicks.in/products/adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-09T15:41:10.932Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-jordan-air-jordan-4-retro-black-white-rust-pink-white",
+    "slug": "jordan-air-jordan-4-retro-black-white-rust-pink-white",
+    "brand": "Jordan",
+    "model": "Air Jordan 4 Retro",
+    "colorway": "Black / White / Rust Pink / White",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#e093a6"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_HV0823-001-PHSRH001-4X5.webp?v=1796885816",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_HV0823-001-PHCTH001-4X5.webp?v=1796885816",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_HV0823-001-PHCFH001-4X5.webp?v=1796885816"
+    ],
+    "description": "Step into a classic. This AJ4 throws it back with full-grain leather and premium textiles. Iconic design elements from the original, like floating eyestays and mesh-inspired accents, feel just as fresh as they did in '89. Nike Air technolog",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 19495,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-4-retro-black-white-rust-pink-white",
+        "inStock": false,
+        "sizes": [],
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      }
+    ]
+  },
+  {
     "id": "sk-nike-vomero-plus-white-metallic-silver-bleached-lilac",
     "slug": "nike-vomero-plus-white-metallic-silver-bleached-lilac",
     "brand": "Nike",
@@ -129,75 +262,6 @@
       {
         "retailerId": "vnv",
         "url": "https://www.vegnonveg.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Auburn",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
-    "slug": "adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
-    "brand": "adidas",
-    "model": "Pw Adistar Jellyfish",
-    "colorway": "Dark Brown / Frozen Green",
-    "category": "Lifestyle",
-    "palette": [
-      "#2f6f4e",
-      "#6b4a2f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_df25837f-1c30-42af-a6b3-27191eb594b6.jpg?v=1788180697",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_acbff376-3679-4260-9276-7fe04b0c5820.jpg?v=1788180697",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_45cc41fe-13b0-4cd6-8041-dbf0c94b453f.jpg?v=1788180697"
-    ],
-    "description": "The Pharrell x adidas Adistar Jellyfish continues to build momentum. After earlier pairs like the clean white version and the more recent “Crystal Sand” look, the next colorway is now set to arrive in Dark Brown/Frozen Green . This new “Fro",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 29999,
-        "url": "https://www.superkicks.in/products/adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Dark%20Brown",
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-12-09T15:41:10.932Z"
@@ -1228,9 +1292,12 @@
         "url": "https://www.superkicks.in/products/jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
         "inStock": true,
         "sizes": [
-          "8"
+          "8",
+          "9",
+          "10",
+          "11"
         ],
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
       },
       {
         "retailerId": "nike",
@@ -4186,11 +4253,9 @@
         "retailerId": "superkicks",
         "price": 10295,
         "url": "https://www.superkicks.in/products/nike-sb-air-force-1-navy-black-navy",
-        "inStock": true,
-        "sizes": [
-          "11"
-        ],
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
+        "inStock": false,
+        "sizes": [],
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
       },
       {
         "retailerId": "nike",
@@ -4460,10 +4525,9 @@
         "sizes": [
           "7",
           "9",
-          "10",
-          "11"
+          "10"
         ],
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
       },
       {
         "retailerId": "adidas",
@@ -5061,12 +5125,11 @@
         "url": "https://www.superkicks.in/products/converse-x-ben-raemers-louie-lopez-pro-2-navy-navy-silver",
         "inStock": true,
         "sizes": [
-          "7",
           "8",
           "9",
           "11"
         ],
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
       },
       {
         "retailerId": "amazon",
@@ -6282,64 +6345,6 @@
       {
         "retailerId": "vnv",
         "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Classic%20Ecru",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-70-dia-de-muertos-black-classic-ecru",
-    "slug": "converse-chuck-70-dia-de-muertos-black-classic-ecru",
-    "brand": "Converse",
-    "model": "Chuck 70 Dia De Muertos",
-    "colorway": "Black / Classic Ecru",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_32cf36ed-1fcf-4091-9b52-1aeb776694e3.jpg?v=1793714494",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_5aaedbdb-8c70-4479-a750-37374f038e12.jpg?v=1793714494",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_862debdf-0f45-423c-a30f-ba979196d31e.jpg?v=1793714494"
-    ],
-    "description": "The Chuck 70 celebrates Dia de Muertos with vibrant details inspired by traditions that honor and welcome back loved ones. Premium canvas and optimal underfoot comfort help keep the celebration going. Premium canvas upper with screen printe",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 7499,
-        "url": "https://www.superkicks.in/products/converse-chuck-70-dia-de-muertos-black-classic-ecru",
-        "inStock": true,
-        "sizes": [
-          "11"
-        ],
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%2070%20Dia%20De%20Muertos%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%2070%20Dia%20De%20Muertos%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%2070%20Dia%20De%20Muertos%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%2070%20Dia%20De%20Muertos%20Black",
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-05T10:00:16.243Z"
