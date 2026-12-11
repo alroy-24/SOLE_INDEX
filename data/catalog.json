@@ -1,5 +1,73 @@
 [
   {
+    "id": "sk-jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
+    "slug": "jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
+    "brand": "Jordan",
+    "model": "Air Jordan 11 Retro OG Space Jam",
+    "colorway": "Multi / Color / Varsity Royal / White / Black",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#c2362f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_8_CT8012-900-PHSRH001-4X5_a46895cd-41da-42d1-8c72-4922415f45ac.webp?v=1796102971",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_CT8012-900-PHCTH001-4X5_05538e3d-a8e9-4b59-8fc6-136137ac1753.webp?v=1796102971",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_1_CT8012-900-PHCFH001-4X5_2efebbad-39ba-49be-a4e5-8363a8d79295.webp?v=1796102971"
+    ],
+    "description": "Legends look good in any dimension. This AJ11 is proof. First made famous by MJ on the big screen, it became an icon generations would make their own. Different eras. Different connections. Same unmistakable energy. Now it’s back in orbit f",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 20295,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
+        "inStock": true,
+        "sizes": [
+          "8",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-11T18:50:03.297Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-01T20:05:13.635Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-01T20:05:13.635Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-01T20:05:13.635Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-01T20:05:13.635Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-01T20:05:13.635Z"
+      }
+    ]
+  },
+  {
     "id": "sk-adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
     "slug": "adidas-pw-adistar-jellyfish-dark-brown-frozen-green",
     "brand": "adidas",
@@ -91,9 +159,14 @@
         "retailerId": "superkicks",
         "price": 19495,
         "url": "https://www.superkicks.in/products/jordan-air-jordan-4-retro-black-white-rust-pink-white",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-12-10T17:26:32.772Z"
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-11T18:50:03.297Z"
       },
       {
         "retailerId": "nike",
@@ -211,9 +284,9 @@
       "#f4f1e9"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/25_d45b842f-f903-4048-b22f-7b38224eaf38.jpg?v=1788180811",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_6a3c9531-ef7f-48e3-8afc-b7549ed843e0.jpg?v=1788180811",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_b236773f-5ef8-44e9-9ec5-ff0a726f408f.jpg?v=1788180811"
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_6e5ec502-87e3-4dc5-a0ea-c5bbbea7816c.png?v=1796976647",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/8_3395a639-1ee2-45a8-98bf-879110ee056f.png?v=1796976647",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_30102d69-bf57-4387-b2b6-472fe414e624.png?v=1796976647"
     ],
     "description": "The Pharrell x adidas VIRGINIA Adistar Jellyfish “Auburn Timber” pairs a layered auburn mesh upper with organic overlays, electric yellow accents and a sculptural cage design. An oversized midsole with adidas Torsion technology adds stabili",
     "offers": [
@@ -569,10 +642,9 @@
         "inStock": true,
         "sizes": [
           "7",
-          "9",
-          "10"
+          "9"
         ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
+        "fetchedAt": "2026-12-11T18:50:03.297Z"
       },
       {
         "retailerId": "amazon",
@@ -628,13 +700,12 @@
         "url": "https://www.superkicks.in/products/puma-x-represent-deviate-nitro-elite-4-alpine-snow-puma-black",
         "inStock": true,
         "sizes": [
-          "7",
           "8",
           "9",
           "10",
           "11"
         ],
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
+        "fetchedAt": "2026-12-11T18:50:03.297Z"
       },
       {
         "retailerId": "amazon",
@@ -1261,75 +1332,6 @@
       {
         "retailerId": "vnv",
         "url": "https://www.vegnonveg.com/search?q=Nike%20Dunk%20Low%20Retro%20Blue%20Void",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
-    "slug": "jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
-    "brand": "Jordan",
-    "model": "Air Jordan 11 Retro OG Space Jam",
-    "colorway": "Multi / Color / Varsity Royal / White / Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#c2362f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_8_CT8012-900-PHSRH001-4X5_a46895cd-41da-42d1-8c72-4922415f45ac.webp?v=1796102971",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_CT8012-900-PHCTH001-4X5_05538e3d-a8e9-4b59-8fc6-136137ac1753.webp?v=1796102971",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_1_CT8012-900-PHCFH001-4X5_2efebbad-39ba-49be-a4e5-8363a8d79295.webp?v=1796102971"
-    ],
-    "description": "Legends look good in any dimension. This AJ11 is proof. First made famous by MJ on the big screen, it became an icon generations would make their own. Different eras. Different connections. Same unmistakable energy. Now it’s back in orbit f",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 20295,
-        "url": "https://www.superkicks.in/products/jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
-        "inStock": true,
-        "sizes": [
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-10T17:26:32.772Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%2011%20Retro%20OG%20Space%20Jam%20Multi",
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-12-01T20:05:13.635Z"
@@ -2705,12 +2707,11 @@
         "sizes": [
           "6",
           "8",
-          "9",
           "10",
           "11",
           "12"
         ],
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
+        "fetchedAt": "2026-12-11T18:50:03.297Z"
       },
       {
         "retailerId": "nike",
