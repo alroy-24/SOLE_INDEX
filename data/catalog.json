@@ -1,5 +1,139 @@
 [
   {
+    "id": "sk-jordan-air-jordan-1-retro-high-og-black-antique-silver-smoke-grey-white",
+    "slug": "jordan-air-jordan-1-retro-high-og-black-antique-silver-smoke-grey-white",
+    "brand": "Jordan",
+    "model": "Air Jordan 1 Retro High OG",
+    "colorway": "Black / Antique Silver / Smoke Grey / White",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_IX6373-005-PHSRH001-4X5.webp?v=1797247856",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_IX6373-005-PHCTH001-4X5.webp?v=1797247856",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_IX6373-005-PHCFH001-4X5.webp?v=1797247856"
+    ],
+    "description": "First released in 1985, the AJ1 set the tone for years of innovation through the Air Jordan signature line. More than four decades since the design forever changed the future of footwear, the icon returns in a smoldering colorway, true to f",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 16995,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-1-retro-high-og-black-antique-silver-smoke-grey-white",
+        "inStock": false,
+        "sizes": [],
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%201%20Retro%20High%20OG%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%201%20Retro%20High%20OG%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%201%20Retro%20High%20OG%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%201%20Retro%20High%20OG%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%201%20Retro%20High%20OG%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-adidas-originals-adidas-skateboarding-stan-smith-adv-milou-cloud-white-preloved-red-chalk-white",
+    "slug": "adidas-originals-adidas-skateboarding-stan-smith-adv-milou-cloud-white-preloved-red-chalk-white",
+    "brand": "adidas",
+    "model": "Adidas Skateboarding Stan Smith Adv Milou",
+    "colorway": "Cloud White / Preloved Red / Chalk White",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#e7dfcd",
+      "#c2362f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_a924058f-bed1-48fa-b5ac-84d4658243d7.jpg?v=1793963963",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/7_2f4ed76b-0d5e-4532-a62d-e31f5cc81217.jpg?v=1793963963",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_0c1ebb21-0ba5-49b0-992b-80c9297f15aa.jpg?v=1793963963"
+    ],
+    "description": "At the intersection of tennis and skateboarding, the adidas Skateboarding Stan Smith ADV x Vincent Milou offers the French skater a rare privilege: reinventing Stan Smith's iconic model with his personal blessing. Inspired by the clay court",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 10999,
+        "url": "https://www.superkicks.in/products/adidas-originals-adidas-skateboarding-stan-smith-adv-milou-cloud-white-preloved-red-chalk-white",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20Adidas%20Skateboarding%20Stan%20Smith%20Adv%20Milou%20Cloud%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20Adidas%20Skateboarding%20Stan%20Smith%20Adv%20Milou%20Cloud%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20Adidas%20Skateboarding%20Stan%20Smith%20Adv%20Milou%20Cloud%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20Adidas%20Skateboarding%20Stan%20Smith%20Adv%20Milou%20Cloud%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20Adidas%20Skateboarding%20Stan%20Smith%20Adv%20Milou%20Cloud%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
+      }
+    ]
+  },
+  {
     "id": "sk-jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
     "slug": "jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
     "brand": "Jordan",
@@ -297,9 +431,10 @@
           "7",
           "8",
           "9",
-          "10"
+          "10",
+          "11"
         ],
-        "fetchedAt": "2026-12-12T17:30:04.292Z"
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
       },
       {
         "retailerId": "adidas",
@@ -5558,13 +5693,12 @@
         "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-throwback-deep-bordeaux-black",
         "inStock": true,
         "sizes": [
-          "7",
           "8",
           "9",
           "10",
           "11"
         ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
+        "fetchedAt": "2026-12-14T18:08:14.471Z"
       },
       {
         "retailerId": "amazon",
@@ -6221,130 +6355,6 @@
       {
         "retailerId": "vnv",
         "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%201%20Mid%20Se%20(Gs)%20Team%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-70-seasonal-color-deep-bordeaux-egret-black",
-    "slug": "converse-chuck-70-seasonal-color-deep-bordeaux-egret-black",
-    "brand": "Converse",
-    "model": "Chuck 70 Seasonal Color",
-    "colorway": "Deep Bordeaux / Egret / Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_68c56a12-ffda-4a6b-8b8a-f3d3336b0d95.jpg?v=1793714327",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_6a1c26ff-47f1-4756-9641-373d74ac957d.jpg?v=1793714327",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_92f4454a-5cce-4b3d-8a77-cf7332c373ff.jpg?v=1793714327"
-    ],
-    "description": "Signature details from the classic design, brought to the present day with superior comfort - and new colors. A heavyweight, durable canvas for that structured Chuck 70 look and feel OrthoLite cushioning helps provide consistent underfoot c",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 5499,
-        "url": "https://www.superkicks.in/products/converse-chuck-70-seasonal-color-deep-bordeaux-egret-black",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%2070%20Seasonal%20Color%20Deep%20Bordeaux",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%2070%20Seasonal%20Color%20Deep%20Bordeaux",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%2070%20Seasonal%20Color%20Deep%20Bordeaux",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%2070%20Seasonal%20Color%20Deep%20Bordeaux",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-lo-premium-leather-classic-ecru-black-light-brown",
-    "slug": "converse-chuck-taylor-lo-premium-leather-classic-ecru-black-light-brown",
-    "brand": "Converse",
-    "model": "Chuck Taylor Lo Premium Leather",
-    "colorway": "Classic Ecru / Black / Light Brown",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#6b4a2f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_8805d03b-e099-4198-8da8-a1d9ee0a78f5.jpg?v=1793779935",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_fd0d688c-d48b-4898-b54c-492a87039b18.jpg?v=1793779935",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_3e9150d4-94c6-4a80-830a-dc39bc07cb94.jpg?v=1793779935"
-    ],
-    "description": "These premium leather sneakers pair a sleek silhouette and incognito cushioning with a pre-scuffed vibe that looks authentically worn in from the first wear. Burnished premium leather for a luxe look and feel with EVA Foam Sockliner provide",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 6999,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-lo-premium-leather-classic-ecru-black-light-brown",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Classic%20Ecru",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Classic%20Ecru",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Classic%20Ecru",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20Lo%20Premium%20Leather%20Classic%20Ecru",
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-05T10:00:16.243Z"
