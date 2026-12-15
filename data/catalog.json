@@ -1,5 +1,74 @@
 [
   {
+    "id": "sk-jordan-air-jordan-4-retro-black-white-rust-pink-white",
+    "slug": "jordan-air-jordan-4-retro-black-white-rust-pink-white",
+    "brand": "Jordan",
+    "model": "Air Jordan 4 Retro",
+    "colorway": "Black / White / Rust Pink / White",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#e093a6"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_HV0823-001-PHSRH001-4X5.webp?v=1796885816",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_HV0823-001-PHCTH001-4X5.webp?v=1796885816",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_HV0823-001-PHCFH001-4X5.webp?v=1796885816"
+    ],
+    "description": "Step into a classic. This AJ4 throws it back with full-grain leather and premium textiles. Iconic design elements from the original, like floating eyestays and mesh-inspired accents, feel just as fresh as they did in '89. Nike Air technolog",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 19495,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-4-retro-black-white-rust-pink-white",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-11T18:50:03.297Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-10T17:26:32.772Z"
+      }
+    ]
+  },
+  {
     "id": "sk-jordan-air-jordan-1-retro-high-og-black-antique-silver-smoke-grey-white",
     "slug": "jordan-air-jordan-1-retro-high-og-black-antique-silver-smoke-grey-white",
     "brand": "Jordan",
@@ -22,9 +91,14 @@
         "retailerId": "superkicks",
         "price": 16995,
         "url": "https://www.superkicks.in/products/jordan-air-jordan-1-retro-high-og-black-antique-silver-smoke-grey-white",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-12-14T18:08:14.471Z"
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-15T22:21:41.549Z"
       },
       {
         "retailerId": "nike",
@@ -265,75 +339,6 @@
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-12-09T15:41:10.932Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-jordan-air-jordan-4-retro-black-white-rust-pink-white",
-    "slug": "jordan-air-jordan-4-retro-black-white-rust-pink-white",
-    "brand": "Jordan",
-    "model": "Air Jordan 4 Retro",
-    "colorway": "Black / White / Rust Pink / White",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#e093a6"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_HV0823-001-PHSRH001-4X5.webp?v=1796885816",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_HV0823-001-PHCTH001-4X5.webp?v=1796885816",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_HV0823-001-PHCFH001-4X5.webp?v=1796885816"
-    ],
-    "description": "Step into a classic. This AJ4 throws it back with full-grain leather and premium textiles. Iconic design elements from the original, like floating eyestays and mesh-inspired accents, feel just as fresh as they did in '89. Nike Air technolog",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 19495,
-        "url": "https://www.superkicks.in/products/jordan-air-jordan-4-retro-black-white-rust-pink-white",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "5",
-          "6",
-          "7"
-        ],
-        "fetchedAt": "2026-12-11T18:50:03.297Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%204%20Retro%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-10T17:26:32.772Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%204%20Retro%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-10T17:26:32.772Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-10T17:26:32.772Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%204%20Retro%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-10T17:26:32.772Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-10T17:26:32.772Z"
       }
     ]
   },
@@ -774,10 +779,9 @@
         "inStock": true,
         "sizes": [
           "7",
-          "10",
-          "11"
+          "10"
         ],
-        "fetchedAt": "2026-12-12T17:30:04.292Z"
+        "fetchedAt": "2026-12-15T22:21:41.549Z"
       },
       {
         "retailerId": "amazon",
@@ -1564,11 +1568,10 @@
         "url": "https://www.superkicks.in/products/adidas-original-hawaii-spzl-shadow-brown-shadow-brown-gum",
         "inStock": true,
         "sizes": [
-          "8",
           "9",
           "11"
         ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
+        "fetchedAt": "2026-12-15T22:21:41.549Z"
       },
       {
         "retailerId": "adidas",
@@ -2634,12 +2637,11 @@
         "url": "https://www.superkicks.in/products/air-force-1-07-black-black-black-shoes-for-men",
         "inStock": true,
         "sizes": [
-          "8",
           "9",
           "10",
           "11"
         ],
-        "fetchedAt": "2026-11-26T11:40:12.173Z"
+        "fetchedAt": "2026-12-15T22:21:41.549Z"
       },
       {
         "retailerId": "nike",
@@ -4595,9 +4597,13 @@
         "retailerId": "superkicks",
         "price": 21999,
         "url": "https://www.superkicks.in/products/adidas-original-wb-karintha-croc-dark-brown-core-black-gold-metallic",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9"
+        ],
+        "fetchedAt": "2026-12-15T22:21:41.549Z"
       },
       {
         "retailerId": "adidas",
@@ -5070,11 +5076,10 @@
         "inStock": true,
         "sizes": [
           "8",
-          "10",
           "11",
           "12"
         ],
-        "fetchedAt": "2026-12-12T17:30:04.292Z"
+        "fetchedAt": "2026-12-15T22:21:41.549Z"
       },
       {
         "retailerId": "amazon",
@@ -5693,12 +5698,13 @@
         "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-throwback-deep-bordeaux-black",
         "inStock": true,
         "sizes": [
+          "7",
           "8",
           "9",
           "10",
           "11"
         ],
-        "fetchedAt": "2026-12-14T18:08:14.471Z"
+        "fetchedAt": "2026-12-15T22:21:41.549Z"
       },
       {
         "retailerId": "amazon",
