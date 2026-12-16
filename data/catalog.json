@@ -1,5 +1,143 @@
 [
   {
+    "id": "sk-adidas-originals-lj-rod-laver-1-stone-hiregr-cwhite",
+    "slug": "adidas-originals-lj-rod-laver-1-stone-hiregr-cwhite",
+    "brand": "adidas",
+    "model": "Lj Rod Laver 1 'Stone'",
+    "colorway": "Hiregr / Cwhite",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#161616"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_7_1-1.webp?v=1797413649",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_9_1-3_abd3cbff-a7f0-42b4-933c-6682ee254e47.webp?v=1797422245",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_164_1-8.webp?v=1797413649"
+    ],
+    "description": "Designed in partnership with rapper Larry June on the classic Rod Laver tennis silhouette. Features a breathable mesh upper with suede overlays, a soft synthetic lining, and a rubber outsole",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 12999,
+        "url": "https://www.superkicks.in/products/adidas-originals-lj-rod-laver-1-stone-hiregr-cwhite",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20Lj%20Rod%20Laver%201%20'Stone'%20Hiregr",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20Lj%20Rod%20Laver%201%20'Stone'%20Hiregr",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20Lj%20Rod%20Laver%201%20'Stone'%20Hiregr",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20Lj%20Rod%20Laver%201%20'Stone'%20Hiregr",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20Lj%20Rod%20Laver%201%20'Stone'%20Hiregr",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-jordan-air-jordan-1-low-tech-grey-college-navy-white",
+    "slug": "jordan-air-jordan-1-low-tech-grey-college-navy-white",
+    "brand": "Jordan",
+    "model": "Air Jordan 1 Low",
+    "colorway": "Tech Grey / College Navy / White",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#9b9b94",
+      "#2f5fa6"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_553558-058-PHSRH001-4X5.webp?v=1797246400",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_13_553558-058-PHCTH001-4X5.webp?v=1797246400",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_553558-058-PHCFH001-4X5.webp?v=1797246400"
+    ],
+    "description": "Inspired by the original that debuted in 1985, the Air Jordan 1 Low offers a clean, classic look that's familiar yet always fresh. With an iconic design that pairs perfectly with any 'fit, these kicks ensure you'll always be on point. Encap",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 8995,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-1-low-tech-grey-college-navy-white",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%201%20Low%20Tech%20Grey",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%201%20Low%20Tech%20Grey",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%201%20Low%20Tech%20Grey",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%201%20Low%20Tech%20Grey",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%201%20Low%20Tech%20Grey",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-16T13:50:31.433Z"
+      }
+    ]
+  },
+  {
     "id": "sk-jordan-air-jordan-4-retro-black-white-rust-pink-white",
     "slug": "jordan-air-jordan-4-retro-black-white-rust-pink-white",
     "brand": "Jordan",
@@ -6225,142 +6363,6 @@
       {
         "retailerId": "vnv",
         "url": "https://www.vegnonveg.com/search?q=Asics%20Japan%20S%20Cream",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-jordan-air-jordan-6-retro-white-white-lt-crimson-black",
-    "slug": "jordan-air-jordan-6-retro-white-white-lt-crimson-black",
-    "brand": "Jordan",
-    "model": "Air Jordan 6 Retro",
-    "colorway": "White / White / Lt Crimson / Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#c2362f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_8c904e3a-4c96-46b9-bef7-ff596a2bc891.jpg?v=1793174592",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_39475c0b-89dc-4cac-8f96-563ad455de3e.jpg?v=1793174592",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_9307a2e3-332f-4b35-b8a7-e77b5156aed1.jpg?v=1793174592"
-    ],
-    "description": "MJ wore 'em when he claimed his first championship and you'll be wearing 'em for—well, whatever you want. Laden with dynamic design lines and those iconic lace locks, these sneakers bring throwback style to any 'fit. Lace up, and let your k",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 18395,
-        "url": "https://www.superkicks.in/products/jordan-air-jordan-6-retro-white-white-lt-crimson-black",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "9",
-          "11",
-          "12"
-        ],
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%206%20Retro%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%206%20Retro%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%206%20Retro%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%206%20Retro%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%206%20Retro%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-jordan-air-jordan-1-mid-se-gs-team-red-white-black-dark-team-red",
-    "slug": "jordan-air-jordan-1-mid-se-gs-team-red-white-black-dark-team-red",
-    "brand": "Jordan",
-    "model": "Air Jordan 1 Mid Se (Gs)",
-    "colorway": "Team Red / White / Black / Dark Team Red",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#c2362f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_30fc765b-cd31-4393-a985-46936e67d9b3.jpg?v=1793599426",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_62928fe5-301b-44fc-9d42-486c4ae6cc57.jpg?v=1793599426",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_909a493b-c2de-4175-9014-f2cac70e7ec7.jpg?v=1793599426"
-    ],
-    "description": "Inspired by the original AJ1, this mid-top edition maintains the iconic look you love while choice colors and crisp leather give it a distinct identity. Leather in the upper offers durability and structure. Nike Air technology absorbs impac",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 8995,
-        "url": "https://www.superkicks.in/products/jordan-air-jordan-1-mid-se-gs-team-red-white-black-dark-team-red",
-        "inStock": true,
-        "sizes": [
-          "3",
-          "4"
-        ],
-        "fetchedAt": "2026-12-06T11:06:41.298Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%201%20Mid%20Se%20(Gs)%20Team%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%201%20Mid%20Se%20(Gs)%20Team%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%201%20Mid%20Se%20(Gs)%20Team%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%201%20Mid%20Se%20(Gs)%20Team%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%201%20Mid%20Se%20(Gs)%20Team%20Red",
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-05T10:00:16.243Z"
