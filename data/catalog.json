@@ -1,5 +1,130 @@
 [
   {
+    "id": "sk-asics-gel-kayano-12-1-black-dark-forest",
+    "slug": "asics-gel-kayano-12-1-black-dark-forest",
+    "brand": "Asics",
+    "model": "Gel-Kayano 12.1",
+    "colorway": "Black / Dark Forest",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_60_1203B250_001_SR_RT_GLB.webp?v=1797425318",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_54_1203B250_001_SB_TP_GLB.webp?v=1797425318",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_42_1203B250_001_SB_FR_GLB.webp?v=1797425318"
+    ],
+    "description": "The GEL-KAYANO 12.1 sneaker combines iconic design details from the version that launched in 2006 and harmonizes them with a modern tooling system. This design's upper was inspired by European gothic armor and its structural properties. The",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 15999,
+        "url": "https://www.superkicks.in/products/asics-gel-kayano-12-1-black-dark-forest",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Asics%20Gel-Kayano%2012.1%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Asics%20Gel-Kayano%2012.1%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Asics%20Gel-Kayano%2012.1%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Asics%20Gel-Kayano%2012.1%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-converse-chuck-taylor-all-star-black-white-red",
+    "slug": "converse-chuck-taylor-all-star-black-white-red",
+    "brand": "Converse",
+    "model": "Chuck Taylor All Star",
+    "colorway": "Black / White / Red",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#c2362f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_288_A24134C_A_107X1_f8c2c51e-8749-4d8f-9576-f9591f5c7c29.webp?v=1797418070",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_157_A24134C_D_107X1_4699e3a6-fd2e-4aeb-b5df-896ca9a77287.webp?v=1797418070",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_144_A24134C_E_107X1_563e1673-3f84-41a1-8cf7-6dabb77061fd.webp?v=1797418070"
+    ],
+    "description": "Inspired by the court, defined by creatives, and ready for the next generation of trailblazers. Since 1908, the formula has been pretty simple. Canvas, rubber, and most importantly, you. Your lived experiences, creativity, and unique point ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 4999,
+        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-black-white-red",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
+      }
+    ]
+  },
+  {
     "id": "sk-adidas-originals-lj-rod-laver-1-stone-hiregr-cwhite",
     "slug": "adidas-originals-lj-rod-laver-1-stone-hiregr-cwhite",
     "brand": "adidas",
@@ -2377,9 +2502,10 @@
         "inStock": true,
         "sizes": [
           "4",
-          "5"
+          "5",
+          "6"
         ],
-        "fetchedAt": "2026-12-12T17:30:04.292Z"
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
       },
       {
         "retailerId": "amazon",
@@ -2768,8 +2894,7 @@
     "offers": [
       {
         "retailerId": "superkicks",
-        "price": 6745,
-        "mrp": 7495,
+        "price": 7495,
         "url": "https://www.superkicks.in/products/air-force-1-07-black-black-black-shoes-for-men",
         "inStock": true,
         "sizes": [
@@ -2777,7 +2902,7 @@
           "10",
           "11"
         ],
-        "fetchedAt": "2026-12-15T22:21:41.549Z"
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
       },
       {
         "retailerId": "nike",
@@ -2836,8 +2961,7 @@
     "offers": [
       {
         "retailerId": "superkicks",
-        "price": 6745,
-        "mrp": 7495,
+        "price": 7495,
         "url": "https://www.superkicks.in/products/nike-air-force-1-07-white-white-white",
         "inStock": true,
         "sizes": [
@@ -2846,7 +2970,7 @@
           "11",
           "12"
         ],
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
       },
       {
         "retailerId": "nike",
@@ -5583,13 +5707,12 @@
         "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-throwback-unearthed-red-egret",
         "inStock": true,
         "sizes": [
-          "7",
           "8",
           "9",
           "10",
           "11"
         ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
+        "fetchedAt": "2026-12-18T08:58:04.728Z"
       },
       {
         "retailerId": "amazon",
@@ -6235,130 +6358,6 @@
       {
         "retailerId": "vnv",
         "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Metallic%20Tweed%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-all-star-metallic-tweed-petal-pit-black-vintage-white",
-    "slug": "converse-chuck-taylor-all-star-metallic-tweed-petal-pit-black-vintage-white",
-    "brand": "Converse",
-    "model": "Chuck Taylor All Star Metallic Tweed",
-    "colorway": "Petal Pit / Black / Vintage White",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_24f07666-2b96-4a17-a60f-ef83b1b71f9a.jpg?v=1793189957",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_8b61a6e8-f0d2-4e19-a4b4-9d9437a1171c.jpg?v=1793189958",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_22247464-1ac0-4734-9a54-b8c4d1e2ef4e.jpg?v=1793189957"
-    ],
-    "description": "Metallic tweed fabrication amps up the classic All Star with a cozy texture and warm shimmers with every step. Metallic tweed construction brings a woven texture and a shimmery pop OrthoLite cushioning helps provide consistent underfoot com",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 4499,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-metallic-tweed-petal-pit-black-vintage-white",
-        "inStock": true,
-        "sizes": [
-          "3",
-          "4",
-          "5",
-          "6",
-          "7"
-        ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Metallic%20Tweed%20Petal%20Pit",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Metallic%20Tweed%20Petal%20Pit",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Metallic%20Tweed%20Petal%20Pit",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Metallic%20Tweed%20Petal%20Pit",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-asics-japan-s-cream-antique-red",
-    "slug": "asics-japan-s-cream-antique-red",
-    "brand": "Asics",
-    "model": "Japan S",
-    "colorway": "Cream / Antique Red",
-    "category": "Lifestyle",
-    "palette": [
-      "#e7dfcd",
-      "#c2362f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_9a85615d-28f9-4c12-b99f-451074834924.jpg?v=1793190165",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_cea8b145-1417-4078-a322-e16dc89ceb19.jpg?v=1793190166",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_983349e1-38fe-4229-b3d8-07f9d4be0f5b.jpg?v=1793190165"
-    ],
-    "description": "The JAPAN S shoes are based on one of our throwback offerings from 1981. This shoe features a court-inspired toe box and classic colorways that take your mind and body to new heights. Updated with a lightweight design and a modified cupsole",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 8999,
-        "url": "https://www.superkicks.in/products/asics-japan-s-cream-antique-red",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Asics%20Japan%20S%20Cream",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Asics%20Japan%20S%20Cream",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Asics%20Japan%20S%20Cream",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Asics%20Japan%20S%20Cream",
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-05T10:00:16.243Z"
