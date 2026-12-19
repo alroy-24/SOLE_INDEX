@@ -495,9 +495,13 @@
         "url": "https://www.superkicks.in/products/jordan-air-jordan-11-retro-og-space-jam-multi-color-varsity-royal-white-black",
         "inStock": true,
         "sizes": [
-          "6"
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
         ],
-        "fetchedAt": "2026-12-17T09:00:44.496Z"
+        "fetchedAt": "2026-12-19T08:45:51.337Z"
       },
       {
         "retailerId": "nike",
@@ -904,11 +908,9 @@
         "sizes": [
           "7",
           "8",
-          "9",
-          "10",
-          "11"
+          "9"
         ],
-        "fetchedAt": "2026-12-08T13:46:19.931Z"
+        "fetchedAt": "2026-12-19T08:45:51.337Z"
       },
       {
         "retailerId": "adidas",
@@ -4374,7 +4376,7 @@
     "offers": [
       {
         "retailerId": "superkicks",
-        "price": 15999,
+        "price": 13999,
         "mrp": 19999,
         "url": "https://www.superkicks.in/products/adidas-originals-x-sp5der-adizero-f50-formotion-solar-green-core-black-silver-metallic",
         "inStock": true,
@@ -4383,7 +4385,7 @@
           "10",
           "11"
         ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
+        "fetchedAt": "2026-12-19T08:45:51.337Z"
       },
       {
         "retailerId": "adidas",
@@ -4512,7 +4514,7 @@
     "offers": [
       {
         "retailerId": "superkicks",
-        "price": 16999,
+        "price": 13999,
         "mrp": 19999,
         "url": "https://www.superkicks.in/products/adidas-original-x-sp5der-adizero-f50-formotion-red-supplier-colour-core-black",
         "inStock": true,
@@ -4521,7 +4523,7 @@
           "9",
           "11"
         ],
-        "fetchedAt": "2026-11-25T11:51:44.713Z"
+        "fetchedAt": "2026-12-19T08:45:51.337Z"
       },
       {
         "retailerId": "adidas",
