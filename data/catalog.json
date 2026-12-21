@@ -908,10 +908,9 @@
         "sizes": [
           "7",
           "8",
-          "9",
-          "10"
+          "9"
         ],
-        "fetchedAt": "2026-12-20T08:50:52.731Z"
+        "fetchedAt": "2026-12-21T09:52:35.219Z"
       },
       {
         "retailerId": "adidas",
@@ -2968,12 +2967,15 @@
         "url": "https://www.superkicks.in/products/nike-air-force-1-07-white-white-white",
         "inStock": true,
         "sizes": [
+          "6",
+          "7",
+          "8",
           "9",
           "10",
           "11",
           "12"
         ],
-        "fetchedAt": "2026-12-18T08:58:04.728Z"
+        "fetchedAt": "2026-12-21T09:52:35.219Z"
       },
       {
         "retailerId": "nike",
@@ -3711,7 +3713,6 @@
         "url": "https://www.superkicks.in/products/nike-air-force-1-07-lv8-dark-team-red-black-white",
         "inStock": true,
         "sizes": [
-          "6",
           "7",
           "8",
           "9",
@@ -3719,7 +3720,7 @@
           "11",
           "12"
         ],
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
+        "fetchedAt": "2026-12-21T09:52:35.219Z"
       },
       {
         "retailerId": "nike",
