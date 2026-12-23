@@ -1,5 +1,974 @@
 [
   {
+    "id": "sk-nike-moon-shoe-suede-sanddrift-white-pale-ivory",
+    "slug": "nike-moon-shoe-suede-sanddrift-white-pale-ivory",
+    "brand": "Nike",
+    "model": "Moon Shoe Suede",
+    "colorway": "Sanddrift / White / Pale Ivory",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#e7dfcd"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_JA5410-100-PHSRH001-4X5.webp?v=1797851778",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_JA5410-100-PHCTH001-4X5.webp?v=1797851778",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_JA5410-100-PHCFH001-4X5.webp?v=1797851778"
+    ],
+    "description": "Before Nike was even called Nike, Bill Bowerman created the company's first running shoe using a waffle iron. This modern take brings the original design back into the limelight. A suede upper pairs with a Waffle sole to update its '70s run",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 9995,
+        "url": "https://www.superkicks.in/products/nike-moon-shoe-suede-sanddrift-white-pale-ivory",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Moon%20Shoe%20Suede%20Sanddrift",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Moon%20Shoe%20Suede%20Sanddrift",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Moon%20Shoe%20Suede%20Sanddrift",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Moon%20Shoe%20Suede%20Sanddrift",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Moon%20Shoe%20Suede%20Sanddrift",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-pegasus-premium-summit-white-black-orange-pulse",
+    "slug": "nike-pegasus-premium-summit-white-black-orange-pulse",
+    "brand": "Nike",
+    "model": "Pegasus Premium",
+    "colorway": "Summit White / Black / Orange Pulse",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#d8702f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HQ2592-112_PHSRH000-2000.webp?v=1797933903",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_13_HQ2592-112-PHCTH001-4X5.webp?v=1797850407",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_HQ2592-112-PHCFH001-4X5.webp?v=1797850407"
+    ],
+    "description": "The Pegasus Premium supercharges responsive cushioning with a triple stack of our most powerful running technologies: ZoomX foam, a sculpted Air Zoom unit and ReactX foam. It’s the most responsive Pegasus ever, providing high energy return ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 19295,
+        "url": "https://www.superkicks.in/products/nike-pegasus-premium-summit-white-black-orange-pulse",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Pegasus%20Premium%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Pegasus%20Premium%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Pegasus%20Premium%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Pegasus%20Premium%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Pegasus%20Premium%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-air-max-95-big-bubble-og-sea-spray-volt-black-anthracite",
+    "slug": "nike-air-max-95-big-bubble-og-sea-spray-volt-black-anthracite",
+    "brand": "Nike",
+    "model": "Air Max 95 Big Bubble OG",
+    "colorway": "Sea Spray / Volt / Black / Anthracite",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM4740-300_PHSRH000-2000.webp?v=1797942840",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM4740-300_PHCTH001-2000.webp?v=1797942840",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM4740-300_PHCFH001-2000.webp?v=1797942840"
+    ],
+    "description": "Taking inspiration from the human body and '90s track aesthetics, the Air Max 95 mixes unbelievable comfort with fast-paced style. The wavy side panels add natural flow to any outfit while visible cushioning in the heel and forefoot deliver",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 15995,
+        "url": "https://www.superkicks.in/products/nike-air-max-95-big-bubble-og-sea-spray-volt-black-anthracite",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Sea%20Spray",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Sea%20Spray",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Sea%20Spray",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Sea%20Spray",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Sea%20Spray",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-sb-dunk-low-pro-summit-white-grey-fog-summit-white",
+    "slug": "nike-sb-dunk-low-pro-summit-white-grey-fog-summit-white",
+    "brand": "Nike",
+    "model": "Sb Dunk Low Pro",
+    "colorway": "Summit White / Grey Fog / Summit White",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IU3769-100_PHSRH000-2000.webp?v=1797934841",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IU3769-100_PHCTH001-2000.webp?v=1797934841",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IU3769-100_PHCFH001-2000.webp?v=1797934841"
+    ],
+    "description": "You can always count on a classic. The Dunk Low pairs its iconic color blocking with premium materials and plush padding for game-changing comfort. The possibilities are endless—how will you wear your Dunks? Genuine leather upper softens an",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 9995,
+        "url": "https://www.superkicks.in/products/nike-sb-dunk-low-pro-summit-white-grey-fog-summit-white",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Sb%20Dunk%20Low%20Pro%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Sb%20Dunk%20Low%20Pro%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Sb%20Dunk%20Low%20Pro%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Sb%20Dunk%20Low%20Pro%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Sb%20Dunk%20Low%20Pro%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-sb-dunk-low-pro-black-black-black-gum-light-brown",
+    "slug": "nike-sb-dunk-low-pro-black-black-black-gum-light-brown",
+    "brand": "Nike",
+    "model": "Sb Dunk Low Pro",
+    "colorway": "Black / Black / Black / Gum Light Brown",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#e7dfcd",
+      "#6b4a2f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IU3769-001_PHSRH001_4X5-2000.webp?v=1797934432",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IU3769-001_PHCTH001_4X5-2000.webp?v=1797934432",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IU3769-001_PHCFH001_4X5-2000.webp?v=1797934432"
+    ],
+    "description": "You can always count on a classic. The Dunk Low pairs its iconic color blocking with premium materials and plush padding for game-changing comfort. The possibilities are endless—how will you wear your Dunks? Genuine leather upper softens an",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 9995,
+        "url": "https://www.superkicks.in/products/nike-sb-dunk-low-pro-black-black-black-gum-light-brown",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Sb%20Dunk%20Low%20Pro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Sb%20Dunk%20Low%20Pro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Sb%20Dunk%20Low%20Pro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Sb%20Dunk%20Low%20Pro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Sb%20Dunk%20Low%20Pro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-pegasus-premium-off-white-black-pink-spell-hyper-pink",
+    "slug": "nike-pegasus-premium-off-white-black-pink-spell-hyper-pink",
+    "brand": "Nike",
+    "model": "Pegasus Premium",
+    "colorway": "Off White / Black / Pink Spell / Hyper Pink",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#e093a6"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HQ2593-110_PHSRH000-2000.webp?v=1797933710",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HQ2593-110_PHCTH001_4X5-2000.webp?v=1797933482",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HQ2593-110_PHCFH001_4X5-2000.webp?v=1797933482"
+    ],
+    "description": "The Pegasus Premium supercharges responsive cushioning with a triple stack of our most powerful running technologies: ZoomX foam, a sculpted Air Zoom unit and ReactX foam. It’s the most responsive Pegasus ever, providing high energy return ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 19295,
+        "url": "https://www.superkicks.in/products/nike-pegasus-premium-off-white-black-pink-spell-hyper-pink",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Pegasus%20Premium%20Off%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Pegasus%20Premium%20Off%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Pegasus%20Premium%20Off%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Pegasus%20Premium%20Off%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Pegasus%20Premium%20Off%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-air-max-95-big-bubble-og-light-bone-black-buff-gold-shadow-brown",
+    "slug": "nike-air-max-95-big-bubble-og-light-bone-black-buff-gold-shadow-brown",
+    "brand": "Nike",
+    "model": "Air Max 95 Big Bubble OG",
+    "colorway": "Light Bone / Black / Buff Gold / Shadow Brown",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#e7dfcd",
+      "#6b4a2f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM4740-019_PHSRH000-2000.webp?v=1797933396",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM4740-019_PHCTH001-2000.webp?v=1797933396",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM4740-019_PHCFH001-2000.webp?v=1797933396"
+    ],
+    "description": "Taking inspiration from the human body and '90s track aesthetics, the Air Max 95 mixes unbelievable comfort with fast-paced style. The wavy side panels add natural flow to any outfit while visible cushioning in the heel and forefoot deliver",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 15995,
+        "url": "https://www.superkicks.in/products/nike-air-max-95-big-bubble-og-light-bone-black-buff-gold-shadow-brown",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Light%20Bone",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Light%20Bone",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Light%20Bone",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Light%20Bone",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20OG%20Light%20Bone",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-air-rift-pencil-point-pewter-grey",
+    "slug": "nike-air-rift-pencil-point-pewter-grey",
+    "brand": "Nike",
+    "model": "Air Rift",
+    "colorway": "Pencil Point / Pewter Grey",
+    "category": "Lifestyle",
+    "palette": [
+      "#9b9b94",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HQ1474-003_PHSRH000-2000.webp?v=1797932904",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_HQ1474-003-PHCTH001-4X5.webp?v=1797932635",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_HQ1474-003-PHCFH001-4X5.webp?v=1797932635"
+    ],
+    "description": "When you want to be barefoot but you need a shoe, go with the Air Rift. Adjustable straps let you easily slide into this split-toe design based on the '96 original. Add some Air cushioning in the heel and your feet will feel like they're we",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 11895,
+        "url": "https://www.superkicks.in/products/nike-air-rift-pencil-point-pewter-grey",
+        "inStock": true,
+        "sizes": [
+          "4.5",
+          "5.5",
+          "6.5"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Rift%20Pencil%20Point",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Air%20Rift%20Pencil%20Point",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Rift%20Pencil%20Point",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Rift%20Pencil%20Point",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Rift%20Pencil%20Point",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-dunk-low-retro-black-black-sail",
+    "slug": "nike-dunk-low-retro-black-black-sail",
+    "brand": "Nike",
+    "model": "Dunk Low Retro",
+    "colorway": "Black / Black / Sail",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_IR3559-002-PHSRH001-4X5.webp?v=1797929378",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_IR3559-002-PHCTH001-4X5.webp?v=1797929378",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_IR3559-002-PHCFH001-4X5.webp?v=1797929378"
+    ],
+    "description": "You can always count on a classic. This Dunk Low features a suede upper for vintage appeal. Like all Dunks, it has plush padding for game-changing comfort that lasts. Upper softens and gains vintage character with wear. Foam midsole offers ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 9995,
+        "url": "https://www.superkicks.in/products/nike-dunk-low-retro-black-black-sail",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-dunk-low-retro-black-legend-caramel-ale-brown-twine",
+    "slug": "nike-dunk-low-retro-black-legend-caramel-ale-brown-twine",
+    "brand": "Nike",
+    "model": "Dunk Low Retro",
+    "colorway": "Black / Legend Caramel / Ale Brown / Twine",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#6b4a2f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_IR3559-001-PHSRH001-4X5.webp?v=1797929033",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_IR3559-001-PHCTH001-4X5.webp?v=1797929033",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_IR3559-001-PHCFH001-4X5.webp?v=1797929033"
+    ],
+    "description": "You can always count on a classic. This Dunk Low features a suede upper for vintage appeal. Like all Dunks, it has plush padding for game-changing comfort that lasts. Upper softens and gains vintage character with wear. Foam midsole offers ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 9995,
+        "url": "https://www.superkicks.in/products/nike-dunk-low-retro-black-legend-caramel-ale-brown-twine",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Dunk%20Low%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-jordan-air-jordan-1-low-se-black-metallic-silver-pale-ivory",
+    "slug": "jordan-air-jordan-1-low-se-black-metallic-silver-pale-ivory",
+    "brand": "Jordan",
+    "model": "Air Jordan 1 Low Se",
+    "colorway": "Black / Metallic Silver / Pale Ivory",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_9_JA7166-001-PHSRH001-4X5.webp?v=1797926922",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_11_JA7166-001-PHCTH001-4X5.webp?v=1797926922",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_JA7166-001-PHCFH001-4X5.webp?v=1797926922"
+    ],
+    "description": "The AJ1 is where it all began. Debuting in 1985, it changed the game from the jump, crossing over from the hardwood to become a cultural icon. With its signature Wings logo, durable build and Nike Air cushioning, the design has stayed true ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 11495,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-1-low-se-black-metallic-silver-pale-ivory",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%201%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%201%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%201%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%201%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%201%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-dunk-low-se-black-elemental-gold-metallic-gold-twine",
+    "slug": "nike-dunk-low-se-black-elemental-gold-metallic-gold-twine",
+    "brand": "Nike",
+    "model": "Dunk Low Se",
+    "colorway": "Black / Elemental Gold / Metallic Gold / Twine",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#d9b441"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_JA5728-001-PHSRH001-4X5_1eff35cf-78f4-4186-ad40-ba11a5c27d3b.webp?v=1797926378",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_JA5728-001-PHCTH001-4X5_7f518293-23f4-463a-ab7e-6a3477f6a0e0.webp?v=1797926378",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_JA5728-001-PHCFH001-4X5_67c7c75f-2f8f-41c4-8a24-40255f6fa4e0.webp?v=1797926378"
+    ],
+    "description": "You can always count on a classic. This Dunk Low features a full-grain leather upper and suede accents. Like all Dunks, it has plush padding for game-changing comfort that lasts. Upper softens and gains vintage character with wear. Foam mid",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 9995,
+        "url": "https://www.superkicks.in/products/nike-dunk-low-se-black-elemental-gold-metallic-gold-twine",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Dunk%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Dunk%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Dunk%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Dunk%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Dunk%20Low%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-air-max-95-big-bubble-phantom-pink-foam-black-phantom",
+    "slug": "nike-air-max-95-big-bubble-phantom-pink-foam-black-phantom",
+    "brand": "Nike",
+    "model": "Air Max 95 Big Bubble",
+    "colorway": "Phantom / Pink Foam / Black / Phantom",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#e093a6"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_JA6021-001-PHSRH001-4X5_1.webp?v=1797927475",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_JA6021-001-PHCTH001-4X5.webp?v=1797926414",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_JA6021-001-PHCFH001-4X5.webp?v=1797926414"
+    ],
+    "description": "Big. Bold. Bounce. The \"Big Bubble\" edition of the 95 has a design that stays true to the original, then stacks the upper with rippling layers and airy mesh. Elevate your style with a little more Air. Plush and comfortable, Max Air cushioni",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 16995,
+        "url": "https://www.superkicks.in/products/nike-air-max-95-big-bubble-phantom-pink-foam-black-phantom",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Max%2095%20Big%20Bubble%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Air%20Max%2095%20Big%20Bubble%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Max%2095%20Big%20Bubble%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-air-force-1-07-se-white-vast-grey-metallic-silver",
+    "slug": "nike-air-force-1-07-se-white-vast-grey-metallic-silver",
+    "brand": "Nike",
+    "model": "Air Force 1 '07 Se",
+    "colorway": "White / Vast Grey / Metallic Silver",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_IX0155-100-PHSRH001-4X5.webp?v=1797590394",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_12_IX0155-100-PHCTH001-4X5.webp?v=1797590394",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_IX0155-100-PHCFH001-4X5.webp?v=1797590394"
+    ],
+    "description": "Comfortable, durable and timeless—it’s number one for a reason. This Air Force 1 pairs its classic silhouette with a mix of real and synthetic leather—topped with shoelery—for a charming look. Mixed leather upper with perforated toe box is ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 10995,
+        "url": "https://www.superkicks.in/products/nike-air-force-1-07-se-white-vast-grey-metallic-silver",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Force%201%20'07%20Se%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Air%20Force%201%20'07%20Se%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Force%201%20'07%20Se%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Force%201%20'07%20Se%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Force%201%20'07%20Se%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
+      }
+    ]
+  },
+  {
     "id": "sk-converse-x-phantaci-jack-purcell-pdm-pristine-brown-anise-flower",
     "slug": "converse-x-phantaci-jack-purcell-pdm-pristine-brown-anise-flower",
     "brand": "Converse",
@@ -4058,11 +5027,10 @@
         "sizes": [
           "7",
           "8",
-          "9",
           "10",
           "11"
         ],
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
+        "fetchedAt": "2026-12-23T09:20:03.024Z"
       },
       {
         "retailerId": "amazon",
@@ -5501,909 +6469,6 @@
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-11T09:58:43.346Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-originals-wales-bonner-adizero-adios-suede-wonder-white-dark-brown-chalk-white",
-    "slug": "adidas-originals-wales-bonner-adizero-adios-suede-wonder-white-dark-brown-chalk-white",
-    "brand": "adidas",
-    "model": "Wales Bonner Adizero Adios Suede",
-    "colorway": "Wonder White / Dark Brown / Chalk White",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#6b4a2f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_4bf685c5-f0b0-4dc0-80b2-16f2eebe2c94.jpg?v=1794385120",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_7d4fbc0b-a0a3-495c-944d-d1f2dfbf9658.jpg?v=1794385120",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_685817f7-81ce-452e-a210-79744df16879.jpg?v=1794385120"
-    ],
-    "description": "The WB Adizero Adios Suede shoes, from the Wales Bonner collaboration, bring together classic adidas heritage and contemporary design. With a regular fit, these shoes are crafted for everyday comfort and effortless wear, blending bold aesth",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 19999,
-        "url": "https://www.superkicks.in/products/adidas-originals-wales-bonner-adizero-adios-suede-wonder-white-dark-brown-chalk-white",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "11"
-        ],
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Wales%20Bonner%20Adizero%20Adios%20Suede%20Wonder%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Wales%20Bonner%20Adizero%20Adios%20Suede%20Wonder%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Wales%20Bonner%20Adizero%20Adios%20Suede%20Wonder%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Wales%20Bonner%20Adizero%20Adios%20Suede%20Wonder%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Wales%20Bonner%20Adizero%20Adios%20Suede%20Wonder%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-original-wb-army-khaki-pony-noble-maroon-gold-metallic-wonder-white",
-    "slug": "adidas-original-wb-army-khaki-pony-noble-maroon-gold-metallic-wonder-white",
-    "brand": "adidas",
-    "model": "Wb Army Khaki Pony",
-    "colorway": "Noble Maroon / Gold Metallic / Wonder White",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#e7dfcd",
-      "#d9b441"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_b3f51460-ac5d-4395-9400-1902635eb5f4.jpg?v=1794385272",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_c5ddb0b3-8953-4625-8319-0d00c0295689.jpg?v=1794385272",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_8aab7b70-8b14-4152-831c-31b5bc8bc096.jpg?v=1794385272"
-    ],
-    "description": "The WB Army Khaki Pony shoes are a striking collaboration between adidas and Wales Bonner. These statement shoes use army-inspired design to create a timeless look. The classic regular fit encourages free and easy movement. The adidas-brand",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 19999,
-        "url": "https://www.superkicks.in/products/adidas-original-wb-army-khaki-pony-noble-maroon-gold-metallic-wonder-white",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Wb%20Army%20Khaki%20Pony%20Noble%20Maroon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Wb%20Army%20Khaki%20Pony%20Noble%20Maroon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Wb%20Army%20Khaki%20Pony%20Noble%20Maroon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Wb%20Army%20Khaki%20Pony%20Noble%20Maroon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Wb%20Army%20Khaki%20Pony%20Noble%20Maroon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-original-wb-bw-army-black-pony-core-black-core-black-gum",
-    "slug": "adidas-original-wb-bw-army-black-pony-core-black-core-black-gum",
-    "brand": "adidas",
-    "model": "Wb Bw Army Black Pony",
-    "colorway": "Core Black / Core Black / Gum",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#e7dfcd"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_63a00d90-bfdd-4503-b689-1da0f5f7b714.jpg?v=1794385437",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_ce191221-98e6-452d-9450-421c38356ec3.jpg?v=1794385437",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_b9a07a49-6094-4bb8-934e-cc4be3977e3b.jpg?v=1794385437"
-    ],
-    "description": "The WB BW Army Black Pony Shoes are part of a collaboration between adidas and Wales Bonner, reimagining classic army-inspired silhouettes. These statement shoes fuse heritage with contemporary flair for those who demand quality and presenc",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 19999,
-        "url": "https://www.superkicks.in/products/adidas-original-wb-bw-army-black-pony-core-black-core-black-gum",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Wb%20Bw%20Army%20Black%20Pony%20Core%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Wb%20Bw%20Army%20Black%20Pony%20Core%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Wb%20Bw%20Army%20Black%20Pony%20Core%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Wb%20Bw%20Army%20Black%20Pony%20Core%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Wb%20Bw%20Army%20Black%20Pony%20Core%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-11T09:58:43.346Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-vomero-plus-pink-smoke-mtlc-red-bronze-mystic-dates",
-    "slug": "nike-vomero-plus-pink-smoke-mtlc-red-bronze-mystic-dates",
-    "brand": "Nike",
-    "model": "Vomero Plus",
-    "colorway": "Pink Smoke / Mtlc Red Bronze / Mystic Dates",
-    "category": "Lifestyle",
-    "palette": [
-      "#9b9b94",
-      "#c2362f",
-      "#e093a6"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_8a439303-8615-4d30-9965-7562080c75ac.jpg?v=1793863838",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_616f86ef-d16a-452b-a0e5-390f1784db4d.jpg?v=1793863839",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_9afbb648-57ad-4817-b750-80016f4f3621.jpg?v=1793863839"
-    ],
-    "description": "A tall stack of responsive, light foam offers next-level cushioning. Take maximum cushioning to the next level with the Vomero Plus. It provides an ultra-comfortable ride for every day runs thanks to a mountainous stack of full-length ZoomX",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 16495,
-        "url": "https://www.superkicks.in/products/nike-vomero-plus-pink-smoke-mtlc-red-bronze-mystic-dates",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "6"
-        ],
-        "fetchedAt": "2026-11-16T10:19:53.900Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Vomero%20Plus%20Pink%20Smoke",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-08T09:40:28.352Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Vomero%20Plus%20Pink%20Smoke",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-08T09:40:28.352Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Vomero%20Plus%20Pink%20Smoke",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-08T09:40:28.352Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Vomero%20Plus%20Pink%20Smoke",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-08T09:40:28.352Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Vomero%20Plus%20Pink%20Smoke",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-08T09:40:28.352Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-air-force-1-07-essential-white-white-black-metallic-silver",
-    "slug": "nike-air-force-1-07-essential-white-white-black-metallic-silver",
-    "brand": "Nike",
-    "model": "Air Force 1 '07 Essential+",
-    "colorway": "White / White / Black / Metallic Silver",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#9b9b94"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_4fe1e13e-6ca7-496c-9abe-4d88adbb967d.jpg?v=1793602282",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_0c30f939-7c2e-4636-9011-709f71b6f953.jpg?v=1793602282",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_e10312f1-6791-45b7-91c5-ba5879fae2ec.jpg?v=1793602282"
-    ],
-    "description": "Comfortable, durable and timeless—it’s number one for a reason. This Air Force 1 pairs its classic silhouette with premium leather and contrast stitching to make an essential sneaker that never misses. Genuine leather upper with perforated ",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 9995,
-        "url": "https://www.superkicks.in/products/nike-air-force-1-07-essential-white-white-black-metallic-silver",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "5",
-          "6",
-          "8"
-        ],
-        "fetchedAt": "2026-11-26T11:40:12.173Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Force%201%20'07%20Essential%2B%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-07T09:23:39.425Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Air%20Force%201%20'07%20Essential%2B%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-07T09:23:39.425Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Force%201%20'07%20Essential%2B%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-07T09:23:39.425Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Force%201%20'07%20Essential%2B%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-07T09:23:39.425Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Force%201%20'07%20Essential%2B%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-07T09:23:39.425Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-gully-labs-gully-number-001-megh-white",
-    "slug": "gully-labs-gully-number-001-megh-white",
-    "brand": "Gully Labs",
-    "model": "Gully Number 001",
-    "colorway": "Megh White",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#161616"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_d354cf60-19ed-45c3-b3e9-39ef9d23a3b8.jpg?v=1793861260",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/6_2886851c-1a92-4f57-8de9-5c68cfb0c992.jpg?v=1793861260",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_a57faf59-5f53-44a6-ad52-20a282541185.jpg?v=1793861260"
-    ],
-    "description": "The “Harvest Line” embroidery draws from the rhythm of collective plantation work, expressing movement as a shared force, one shaped by endurance, resilience, and togetherness. Kara footwear occupies the moment where thought becomes movemen",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 5990,
-        "url": "https://www.superkicks.in/products/gully-labs-gully-number-001-megh-white",
-        "inStock": true,
-        "sizes": [
-          "8",
-          "11",
-          "12"
-        ],
-        "fetchedAt": "2026-12-15T22:21:41.549Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Gully%20Labs%20Gully%20Number%20001%20Megh%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-06T10:03:57.441Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Gully%20Labs%20Gully%20Number%20001%20Megh%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-06T10:03:57.441Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Gully%20Labs%20Gully%20Number%20001%20Megh%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-06T10:03:57.441Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Gully%20Labs%20Gully%20Number%20001%20Megh%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-06T10:03:57.441Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-70-seasonal-color-shadow-purple-egret-black-1",
-    "slug": "converse-chuck-70-seasonal-color-shadow-purple-egret-black-1",
-    "brand": "Converse",
-    "model": "Chuck 70 Seasonal Color",
-    "colorway": "Shadow Purple / Egret / Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#6b4a8a"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_20_dc062050-9a42-4ed7-adc3-cb994ce98b08.jpg?v=1794566129",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_dc354c6b-e262-46b4-8157-7e54e935bf3c.jpg?v=1793714726",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_c87a6afe-f311-431d-b61c-0fa7b1a15f68.jpg?v=1793714726"
-    ],
-    "description": "Signature details from the classic design, brought to the present day with superior comfort - and new colors. A heavyweight, durable canvas for that structured Chuck 70 look and feel OrthoLite cushioning helps provide consistent underfoot c",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 5499,
-        "url": "https://www.superkicks.in/products/converse-chuck-70-seasonal-color-shadow-purple-egret-black-1",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-06T10:03:57.441Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%2070%20Seasonal%20Color%20Shadow%20Purple",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%2070%20Seasonal%20Color%20Shadow%20Purple",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%2070%20Seasonal%20Color%20Shadow%20Purple",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%2070%20Seasonal%20Color%20Shadow%20Purple",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-vomero-plus-lt-armory-blue-mtlc-dark-grey-gridiron",
-    "slug": "nike-vomero-plus-lt-armory-blue-mtlc-dark-grey-gridiron",
-    "brand": "Nike",
-    "model": "Vomero Plus",
-    "colorway": "Lt Armory Blue / Mtlc Dark Grey / Gridiron",
-    "category": "Lifestyle",
-    "palette": [
-      "#9b9b94",
-      "#2f5fa6"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_9606ed3b-496e-43c4-a421-8d9c5804846c.jpg?v=1793864269",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_8a9889c2-f105-4251-9b8a-dee44d9ce363.jpg?v=1793864269",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_13df42fd-414a-42ae-a6e8-85a97d94ad28.jpg?v=1793864269"
-    ],
-    "description": "A tall stack of responsive, light foam offers next-level cushioning. Take maximum cushioning to the next level with the Vomero Plus. It provides an ultra-comfortable ride for every day runs thanks to a mountainous stack of full-length ZoomX",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 15295,
-        "url": "https://www.superkicks.in/products/nike-vomero-plus-lt-armory-blue-mtlc-dark-grey-gridiron",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10"
-        ],
-        "fetchedAt": "2026-11-08T09:40:28.352Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Vomero%20Plus%20Lt%20Armory%20Blue",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Vomero%20Plus%20Lt%20Armory%20Blue",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Vomero%20Plus%20Lt%20Armory%20Blue",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Vomero%20Plus%20Lt%20Armory%20Blue",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Vomero%20Plus%20Lt%20Armory%20Blue",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-x-ben-raemers-louie-lopez-pro-2-navy-navy-silver",
-    "slug": "converse-x-ben-raemers-louie-lopez-pro-2-navy-navy-silver",
-    "brand": "Converse",
-    "model": "X Ben Raemers Louie Lopez Pro 2",
-    "colorway": "Navy / Navy / Silver",
-    "category": "Lifestyle",
-    "palette": [
-      "#9b9b94",
-      "#2f5fa6"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_0a9d1dd7-0c18-4f81-b316-cad22c2c07d9.jpg?v=1793720010",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_5731b441-6624-4917-96b6-d4d72c2c6e0c.jpg?v=1793720010",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_30ff7e13-b2a6-4ccf-9e46-a69d9a847772.jpg?v=1793720010"
-    ],
-    "description": "Ben Raemers and Louie refine the Pro 2 in a fresh new colour combo. Details Durable suede upper provides durability and classic skateboarding style CX foam sockliner for optimal impact cushioning Innovative cupsole design helps give you nex",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 6999,
-        "url": "https://www.superkicks.in/products/converse-x-ben-raemers-louie-lopez-pro-2-navy-navy-silver",
-        "inStock": true,
-        "sizes": [
-          "8",
-          "9",
-          "11"
-        ],
-        "fetchedAt": "2026-12-10T17:26:32.772Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20X%20Ben%20Raemers%20Louie%20Lopez%20Pro%202%20Navy",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20X%20Ben%20Raemers%20Louie%20Lopez%20Pro%202%20Navy",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20X%20Ben%20Raemers%20Louie%20Lopez%20Pro%202%20Navy",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20X%20Ben%20Raemers%20Louie%20Lopez%20Pro%202%20Navy",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-x-palmes-jack-purcell-podium-parisian-night-cloud-dancer",
-    "slug": "converse-x-palmes-jack-purcell-podium-parisian-night-cloud-dancer",
-    "brand": "Converse",
-    "model": "X Palmes Jack Purcell Podium",
-    "colorway": "Parisian Night / Cloud Dancer",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_cc1f7175-e11e-46fb-84a2-b50ac7b4df10.jpg?v=1793719866",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_31846fae-5d6e-4eac-989b-756611d03480.jpg?v=1793719865",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/6_1bceb669-1191-4b60-bd7b-ad0c392393b1.jpg?v=1793719865"
-    ],
-    "description": "Tennis is as much about creating new traditions as it is following existing ones. The Converse x Palmes Jack Purcell PDM balances both, honoring the classic Jack Purcell silhouette with updates that could have only come from the Copenhagen-",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 8999,
-        "url": "https://www.superkicks.in/products/converse-x-palmes-jack-purcell-podium-parisian-night-cloud-dancer",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20X%20Palmes%20Jack%20Purcell%20Podium%20Parisian%20Night",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20X%20Palmes%20Jack%20Purcell%20Podium%20Parisian%20Night",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20X%20Palmes%20Jack%20Purcell%20Podium%20Parisian%20Night",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20X%20Palmes%20Jack%20Purcell%20Podium%20Parisian%20Night",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-x-palmes-jack-purcell-podium-mountain-view-cloud-dancer",
-    "slug": "converse-x-palmes-jack-purcell-podium-mountain-view-cloud-dancer",
-    "brand": "Converse",
-    "model": "X Palmes Jack Purcell Podium",
-    "colorway": "Mountain View / Cloud Dancer",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_270bf44f-cf5c-4fc1-8db5-9d4a0819aafa.jpg?v=1793719692",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_e4db227d-44b7-479d-9dfb-46e03f9cf96c.jpg?v=1793719692",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_f158f2f9-9535-4468-a482-0229a32a5388.jpg?v=1793719692"
-    ],
-    "description": "Tennis is as much about creating new traditions as it is following existing ones. The Converse x Palmes Jack Purcell PDM balances both, honoring the classic Jack Purcell silhouette with updates that could have only come from the Copenhagen-",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 8999,
-        "url": "https://www.superkicks.in/products/converse-x-palmes-jack-purcell-podium-mountain-view-cloud-dancer",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20X%20Palmes%20Jack%20Purcell%20Podium%20Mountain%20View",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20X%20Palmes%20Jack%20Purcell%20Podium%20Mountain%20View",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20X%20Palmes%20Jack%20Purcell%20Podium%20Mountain%20View",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20X%20Palmes%20Jack%20Purcell%20Podium%20Mountain%20View",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-all-star-throwback-unearthed-red-egret",
-    "slug": "converse-chuck-taylor-all-star-throwback-unearthed-red-egret",
-    "brand": "Converse",
-    "model": "Chuck Taylor All Star Throwback",
-    "colorway": "Unearthed / Red / Egret",
-    "category": "Lifestyle",
-    "palette": [
-      "#c2362f",
-      "#6b4a2f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_d465fcc1-a512-43ca-b8f3-ccdf6ec86e72.jpg?v=1793719372",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_8ef7a4c8-db27-4899-bc6e-a97e7ab7393f.jpg?v=1793719372",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_636b1af7-d078-42c0-83cd-9fdc3b41ffce.jpg?v=1793719372"
-    ],
-    "description": "Introducing the Chuck Taylor Throwback. The classic, now built stronger, wider, and unapologetically better. Inspired by 90's style and culture, the Throwback is a super comfortable Chuck that celebrates the raw energy that made the Chuck T",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 5999,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-throwback-unearthed-red-egret",
-        "inStock": true,
-        "sizes": [
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-18T08:58:04.728Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Unearthed",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Unearthed",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Unearthed",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Unearthed",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-all-star-throwback-distressed-studs-black-silver-white-1",
-    "slug": "converse-chuck-taylor-all-star-throwback-distressed-studs-black-silver-white-1",
-    "brand": "Converse",
-    "model": "Chuck Taylor All Star Throwback Distressed Studs",
-    "colorway": "Black / Silver / White",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#9b9b94"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_5b88bffb-2fb9-42ca-ad6c-68d272eb3ab0.jpg?v=1793719284",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_10a0649e-b574-4f3b-8373-a4f95df01881.jpg?v=1793719285",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_e1062a73-a758-4bf6-8978-d51ce6400b42.jpg?v=1793719285"
-    ],
-    "description": "Whether you lived through it or see the highlights on your mood board, well-loved Chucks with DIY details ruled back in the day. Thanks to this Throwback with distressed canvas and stud detailing, the party rages on. Distressed canvas upper",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 6999,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-throwback-distressed-studs-black-silver-white-1",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Distressed%20Studs%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Distressed%20Studs%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Distressed%20Studs%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Distressed%20Studs%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-all-star-throwback-natural-linen-natural-linen",
-    "slug": "converse-chuck-taylor-all-star-throwback-natural-linen-natural-linen",
-    "brand": "Converse",
-    "model": "Chuck Taylor All Star Throwback",
-    "colorway": "Natural Linen / Natural Linen",
-    "category": "Lifestyle",
-    "palette": [
-      "#e7dfcd",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_30cacf6f-7f97-4cbe-bea7-1b14420b4e68.jpg?v=1793715214",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_f4f7899a-64ad-4828-b5ea-d5566088585d.jpg?v=1793715214",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_1fd5a5e5-b2d2-4dd7-8ea0-8ad497c3fc60.jpg?v=1793715214"
-    ],
-    "description": "Iconic Chuck Taylor styling with a utility-inspired twist. Heavyweight canvas and oversized hiking laces add an outdoor edge and a bold sense of style. Ballistic canvas textile upper for a durable look and feel OrthoLite cushioning helps pr",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 5999,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-throwback-natural-linen-natural-linen",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Natural%20Linen",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Natural%20Linen",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Natural%20Linen",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Throwback%20Natural%20Linen",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-05T10:00:16.243Z"
       }
     ]
   }
