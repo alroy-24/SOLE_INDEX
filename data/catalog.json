@@ -1,5 +1,411 @@
 [
   {
+    "id": "sk-nike-p-9000-black-dark-grey-metallic-silver",
+    "slug": "nike-p-9000-black-dark-grey-metallic-silver",
+    "brand": "Nike",
+    "model": "P-9000",
+    "colorway": "Black / Dark Grey / Metallic Silver",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IZ4751-002_PHSRH000-2000.webp?v=1798116511",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IZ4751-002_PHCTH001-2000.webp?v=1798116511",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IZ4751-002_PHCFH001_4X5-2000.webp?v=1798116511"
+    ],
+    "description": "The P-9000 takes 2000s running style to the next level. With a more technical look than its predecessor, lightweight layers of mesh and synthetic leather create a streamlined shape with dimension and durability. Inspired by the Nike Pegasus",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 10995,
+        "url": "https://www.superkicks.in/products/nike-p-9000-black-dark-grey-metallic-silver",
+        "inStock": true,
+        "sizes": [
+          "4"
+        ],
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-p-9000-summit-white-black-lt-khaki-team-red",
+    "slug": "nike-p-9000-summit-white-black-lt-khaki-team-red",
+    "brand": "Nike",
+    "model": "P-9000",
+    "colorway": "Summit White / Black / Lt Khaki / Team Red",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#e7dfcd"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IZ4751-100_PHSRH001_4X5-2000.webp?v=1798141429",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IZ4751-100_PHCTH001_4X5-2000.webp?v=1798141429",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IZ4751-100_PHCFH001_4X5-2000.webp?v=1798141429"
+    ],
+    "description": "The P-9000 takes 2000s running style to the next level. With a more technical look than its predecessor, lightweight layers of mesh and synthetic leather create a streamlined shape with dimension and durability. Inspired by the Nike Pegasus",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 10995,
+        "url": "https://www.superkicks.in/products/nike-p-9000-summit-white-black-lt-khaki-team-red",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6"
+        ],
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20P-9000%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20P-9000%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20P-9000%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20P-9000%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20P-9000%20Summit%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-p-9000-lt-iron-ore-pencil-point-enigma-stone",
+    "slug": "nike-p-9000-lt-iron-ore-pencil-point-enigma-stone",
+    "brand": "Nike",
+    "model": "P-9000",
+    "colorway": "Lt Iron Ore / Pencil Point / Enigma Stone",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_353c8cb0-f421-4027-95db-8f4195bd2677.png?v=1798121083",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/6_e708324c-238c-452f-8c98-a3646fca464f.png?v=1798121083",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/7_82c910ae-5ce1-4008-88d8-7f2d83a61008.png?v=1798121083"
+    ],
+    "description": "The P-9000 takes 2000s running style to the next level. With a more technical look than its predecessor, lightweight layers of mesh and synthetic leather create a streamlined shape with dimension and durability. Inspired by the Nike Pegasus",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 10995,
+        "url": "https://www.superkicks.in/products/nike-p-9000-lt-iron-ore-pencil-point-enigma-stone",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6"
+        ],
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20P-9000%20Lt%20Iron%20Ore",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20P-9000%20Lt%20Iron%20Ore",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20P-9000%20Lt%20Iron%20Ore",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20P-9000%20Lt%20Iron%20Ore",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20P-9000%20Lt%20Iron%20Ore",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-p-9000-black-metallic-silver-dark-grey",
+    "slug": "nike-p-9000-black-metallic-silver-dark-grey",
+    "brand": "Nike",
+    "model": "P-9000",
+    "colorway": "Black / Metallic Silver / Dark Grey",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IZ4752-001_PHSRH000-2000.webp?v=1798120736",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IZ4752-001_PHCTH001-2000.webp?v=1798120736",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IZ4752-001_PHCFH001_4X5-2000.webp?v=1798120736"
+    ],
+    "description": "The P-9000 takes 2000s running style to the next level. With a more technical look than its predecessor, lightweight layers create a streamlined shape with dimension and durability. Inspired by the Nike Pegasus running collection. Textile u",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 10995,
+        "url": "https://www.superkicks.in/products/nike-p-9000-black-metallic-silver-dark-grey",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-p-9000-black-white-particle-grey-volt",
+    "slug": "nike-p-9000-black-white-particle-grey-volt",
+    "brand": "Nike",
+    "model": "P-9000",
+    "colorway": "Black / White / Particle Grey / Volt",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IZ4752-004_PHSRH001_4X5-2000.webp?v=1798120497",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IZ4752-004_PHCTH001_4X5-2000.webp?v=1798120497",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IZ4752-004_PHCFH001_4X5-2000.webp?v=1798120497"
+    ],
+    "description": "The P-9000 takes 2000s running style to the next level. With a more technical look than its predecessor, lightweight layers create a streamlined shape with dimension and durability. Inspired by the Nike Pegasus running collection. Textile u",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 10995,
+        "url": "https://www.superkicks.in/products/nike-p-9000-black-white-particle-grey-volt",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20P-9000%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-rejuven8-run-4x4-pale-ivory-pale-ivory-sail-college-grey",
+    "slug": "nike-rejuven8-run-4x4-pale-ivory-pale-ivory-sail-college-grey",
+    "brand": "Nike",
+    "model": "Rejuven8 Run 4x4",
+    "colorway": "Pale Ivory / Pale Ivory / Sail / College Grey",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IU3143-100_PHSRH000-2000.webp?v=1798141886",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IU3143-100_PHCTH001-2000.webp?v=1798141886",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IU3143-100_PHCFH001_4X5-2000.webp?v=1798141886"
+    ],
+    "description": "Just 'cause it's a recovery day doesn't mean you can't flex. The Rejuven8 Run 4x4 comes with a removable bootie so you can mosey around without any care. But if you do step into the upper, expect big comfort with its cushy foam and encapsul",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 12995,
+        "url": "https://www.superkicks.in/products/nike-rejuven8-run-4x4-pale-ivory-pale-ivory-sail-college-grey",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6"
+        ],
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Rejuven8%20Run%204x4%20Pale%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Rejuven8%20Run%204x4%20Pale%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Rejuven8%20Run%204x4%20Pale%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Rejuven8%20Run%204x4%20Pale%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Rejuven8%20Run%204x4%20Pale%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
+      }
+    ]
+  },
+  {
     "id": "sk-converse-chuck-taylor-all-star-cherry-blossoms-cold-touch-white-brick-snack",
     "slug": "converse-chuck-taylor-all-star-cherry-blossoms-cold-touch-white-brick-snack",
     "brand": "Converse",
@@ -5186,10 +5592,9 @@
         "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-black-egret-black",
         "inStock": true,
         "sizes": [
-          "4",
-          "6"
+          "4"
         ],
-        "fetchedAt": "2026-12-22T09:40:24.964Z"
+        "fetchedAt": "2026-12-26T09:13:40.569Z"
       },
       {
         "retailerId": "amazon",
@@ -5968,402 +6373,6 @@
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-19T10:52:40.592Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-originals-tokyo-ballerina-fruition-supplier-colour-chalk-white-better-scarlet",
-    "slug": "adidas-originals-tokyo-ballerina-fruition-supplier-colour-chalk-white-better-scarlet",
-    "brand": "adidas",
-    "model": "Tokyo Ballerina Fruition",
-    "colorway": "Supplier Colour / Chalk White / Better Scarlet",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#161616"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_cc948b77-0466-4de5-947f-9953acffb013.jpg?v=1794386080",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_e0d6c872-ea82-48df-909c-24362fc1696b.jpg?v=1794386080",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_7b05552e-9171-494b-9a6d-6b621181fad2.jpg?v=1794386079"
-    ],
-    "description": "Redefine retro style with the adidas Originals Tokyo Ballerina Fruition sneakers. Inspired by the British scene of the '70s, they bring a vintage touch to a sleek, low-profile silhouette that feels totally modern. The suede upper provides a",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 9999,
-        "url": "https://www.superkicks.in/products/adidas-originals-tokyo-ballerina-fruition-supplier-colour-chalk-white-better-scarlet",
-        "inStock": true,
-        "sizes": [
-          "3",
-          "4.5",
-          "5",
-          "6",
-          "7"
-        ],
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Tokyo%20Ballerina%20Fruition%20Supplier%20Colour",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Tokyo%20Ballerina%20Fruition%20Supplier%20Colour",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Tokyo%20Ballerina%20Fruition%20Supplier%20Colour",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Tokyo%20Ballerina%20Fruition%20Supplier%20Colour",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Tokyo%20Ballerina%20Fruition%20Supplier%20Colour",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-moon-shoe-og-sail-black-sail-1",
-    "slug": "nike-moon-shoe-og-sail-black-sail-1",
-    "brand": "Nike",
-    "model": "Moon Shoe OG",
-    "colorway": "Sail / Black / Sail",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_88ac1579-93c4-4c56-af81-ec691c1f2c32.png?v=1795004156",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_9c25e3a0-90ac-4c95-8f1c-bd4855979aa6.png?v=1795004156",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_70c9678c-49b1-4395-978b-027ee42ee880.png?v=1795004156"
-    ],
-    "description": "Storytime: Before Nike was even called Nike, Bill Bowerman used a waffle iron to create the company's first running shoe. You guessed it—the Moon Shoe. Mixed materials update its slim upper, while the original Waffle sole maintains its '70s",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 8995,
-        "url": "https://www.superkicks.in/products/nike-moon-shoe-og-sail-black-sail-1",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "5",
-          "6",
-          "7"
-        ],
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Moon%20Shoe%20OG%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Moon%20Shoe%20OG%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Moon%20Shoe%20OG%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Moon%20Shoe%20OG%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Moon%20Shoe%20OG%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-jordan-air-jordan-4-retro-og-bred-black-fire-red-cement-grey-summit-white",
-    "slug": "jordan-air-jordan-4-retro-og-bred-black-fire-red-cement-grey-summit-white",
-    "brand": "Jordan",
-    "model": "Air Jordan 4 Retro OG Bred",
-    "colorway": "Black / Fire Red / Cement Grey / Summit White",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#9b9b94"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_c6cbb418-57b0-4eee-bdd7-5681bc618bad.png?v=1795004385",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_ff4ff557-18ca-4a4f-8786-08efc4483c66.png?v=1795004386",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_22351604-18fb-4816-b004-cc32dd2a0de1.png?v=1795004385"
-    ],
-    "description": "The AJ4 returns in its original \"Bred\" launch colorway from '89. The shape, fit and feel have been remastered to the original specs. The rich upper feels just like it did back when MJ hit \"The Shot.\" Balanced with Fire Red and Cement Grey a",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 19995,
-        "url": "https://www.superkicks.in/products/jordan-air-jordan-4-retro-og-bred-black-fire-red-cement-grey-summit-white",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12"
-        ],
-        "fetchedAt": "2026-12-12T17:30:04.292Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%204%20Retro%20OG%20Bred%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%204%20Retro%20OG%20Bred%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20OG%20Bred%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%204%20Retro%20OG%20Bred%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20OG%20Bred%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-x-haven-chuck-70-jet-black-cloud-dancer-white",
-    "slug": "converse-x-haven-chuck-70-jet-black-cloud-dancer-white",
-    "brand": "Converse",
-    "model": "X Haven Chuck 70",
-    "colorway": "Jet Black / Cloud Dancer / White",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_e3fb3e55-4187-4fdf-9b94-7892e10536e2.png?v=1795003529",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_d2f15f21-fa19-4e81-aee3-7be9197bd877.png?v=1795003529",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_ae808c11-1d51-41b5-8751-b43d7b4c98b5.png?v=1795003529"
-    ],
-    "description": "The Converse x HAVEN Chuck 70 brings together iconic sneaker heritage and functional outdoor-inspired design. Suede and leather upper for a premium, textured finish. GORE-TEX waterproof membrane helps keep feet dry while allowing breathabil",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 10999,
-        "url": "https://www.superkicks.in/products/converse-x-haven-chuck-70-jet-black-cloud-dancer-white",
-        "inStock": true,
-        "sizes": [
-          "8",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-24T09:36:45.232Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20X%20Haven%20Chuck%2070%20Jet%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20X%20Haven%20Chuck%2070%20Jet%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20X%20Haven%20Chuck%2070%20Jet%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20X%20Haven%20Chuck%2070%20Jet%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-converse-x-haven-chuck-70-bungee-cord-cloud-dancer-black",
-    "slug": "converse-converse-x-haven-chuck-70-bungee-cord-cloud-dancer-black",
-    "brand": "Converse",
-    "model": "X Haven Chuck 70",
-    "colorway": "Bungee Cord / Cloud Dancer / Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_8d9bef44-b178-4126-a300-d29416a67e5d.png?v=1795002892",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_5cf037ec-4819-4103-8d3f-6d152f2bc206.png?v=1795002893",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_bfbbac61-1b93-4456-a53f-f4912db8158d.png?v=1795002892"
-    ],
-    "description": "The Converse x HAVEN Chuck 70 brings together iconic sneaker heritage and functional outdoor-inspired design. Suede and leather upper for a premium, textured finish. GORE-TEX waterproof membrane helps keep feet dry while allowing breathabil",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 10999,
-        "url": "https://www.superkicks.in/products/converse-converse-x-haven-chuck-70-bungee-cord-cloud-dancer-black",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-17T09:00:44.496Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20X%20Haven%20Chuck%2070%20Bungee%20Cord",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20X%20Haven%20Chuck%2070%20Bungee%20Cord",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20X%20Haven%20Chuck%2070%20Bungee%20Cord",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20X%20Haven%20Chuck%2070%20Bungee%20Cord",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-air-max-muse-mystic-dates-university-red",
-    "slug": "nike-air-max-muse-mystic-dates-university-red",
-    "brand": "Nike",
-    "model": "Air Max Muse",
-    "colorway": "Mystic Dates / University Red",
-    "category": "Lifestyle",
-    "palette": [
-      "#c2362f",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_e367d21b-32ca-4823-9f78-50f05d7f56a1.png?v=1794920182",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_b8d6322a-8fda-4296-80aa-d9dca152e2f0.png?v=1794920182",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_38035aac-6c87-4f21-bd42-d4555a50ae16.png?v=1794920181"
-    ],
-    "description": "The Air Max Muse is a bold, futuristic addition to the Air Max family. Its exaggerated proportions, sleek finishes and unexpectedly high arch showcase the shoe’s namesake Air technology. A new era of expression is here. Are you ready? Upper",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 14995,
-        "url": "https://www.superkicks.in/products/nike-air-max-muse-mystic-dates-university-red",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "5",
-          "6"
-        ],
-        "fetchedAt": "2026-11-18T10:51:26.912Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Max%20Muse%20Mystic%20Dates",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-18T10:51:26.912Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Air%20Max%20Muse%20Mystic%20Dates",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-18T10:51:26.912Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Max%20Muse%20Mystic%20Dates",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-18T10:51:26.912Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Max%20Muse%20Mystic%20Dates",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-18T10:51:26.912Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Max%20Muse%20Mystic%20Dates",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-18T10:51:26.912Z"
       }
     ]
   }
