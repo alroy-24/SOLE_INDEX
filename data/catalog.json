@@ -23,9 +23,10 @@
         "url": "https://www.superkicks.in/products/nike-p-9000-black-dark-grey-metallic-silver",
         "inStock": true,
         "sizes": [
-          "4"
+          "4",
+          "5"
         ],
-        "fetchedAt": "2026-12-26T09:13:40.569Z"
+        "fetchedAt": "2026-12-27T09:37:42.868Z"
       },
       {
         "retailerId": "nike",
@@ -1550,12 +1551,9 @@
         "retailerId": "superkicks",
         "price": 18999,
         "url": "https://www.superkicks.in/products/asics-x-vandy-the-pink-gel-kayano-12-1-antique-white-antique-white",
-        "inStock": true,
-        "sizes": [
-          "9",
-          "11"
-        ],
-        "fetchedAt": "2026-12-25T09:40:11.073Z"
+        "inStock": false,
+        "sizes": [],
+        "fetchedAt": "2026-12-27T09:37:42.868Z"
       },
       {
         "retailerId": "amazon",
@@ -2978,11 +2976,10 @@
         "sizes": [
           "7",
           "8",
-          "9",
           "10",
           "11"
         ],
-        "fetchedAt": "2026-12-22T09:40:24.964Z"
+        "fetchedAt": "2026-12-27T09:37:42.868Z"
       },
       {
         "retailerId": "nike",
@@ -3118,10 +3115,9 @@
           "7",
           "8",
           "9",
-          "10",
           "11"
         ],
-        "fetchedAt": "2026-12-25T09:40:11.073Z"
+        "fetchedAt": "2026-12-27T09:37:42.868Z"
       },
       {
         "retailerId": "amazon",
@@ -5057,10 +5053,9 @@
         "inStock": true,
         "sizes": [
           "7",
-          "9",
           "12"
         ],
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
+        "fetchedAt": "2026-12-27T09:37:42.868Z"
       },
       {
         "retailerId": "adidas",
@@ -6195,10 +6190,9 @@
           "6",
           "8",
           "10",
-          "11",
           "12"
         ],
-        "fetchedAt": "2026-12-11T18:50:03.297Z"
+        "fetchedAt": "2026-12-27T09:37:42.868Z"
       },
       {
         "retailerId": "nike",
