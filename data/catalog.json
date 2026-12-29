@@ -1,5 +1,709 @@
 [
   {
+    "id": "sk-nike-sb-air-force-1-black-black-black-anthracite",
+    "slug": "nike-sb-air-force-1-black-black-black-anthracite",
+    "brand": "Nike",
+    "model": "Sb Air Force 1",
+    "colorway": "Black / Black / Black / Anthracite",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM8517-002_PHSRH000-2000.webp?v=1798536269",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCTH001_4X5-2000.webp?v=1798362760",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCFH001_4X5-2000.webp?v=1798362760"
+    ],
+    "description": "The classic ‘80s construction of the Air Force 1 is retooled to suit your skateboarding needs. A plush collar adds extra padding around the ankle, and a premium nubuck upper creates a bold yet versatile look. Smooth sidewalls and accents ma",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 10295,
+        "url": "https://www.superkicks.in/products/nike-sb-air-force-1-black-black-black-anthracite",
+        "inStock": false,
+        "sizes": [],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Sb%20Air%20Force%201%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Sb%20Air%20Force%201%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Sb%20Air%20Force%201%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Sb%20Air%20Force%201%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Sb%20Air%20Force%201%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-jordan-air-jordan-3-retro-black-black-black-fire-red",
+    "slug": "jordan-air-jordan-3-retro-black-black-black-fire-red",
+    "brand": "Jordan",
+    "model": "Air Jordan 3 Retro",
+    "colorway": "Black / Black / Black / Fire Red",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#c2362f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IX0198-001_PHSRH001_4X5-2000.webp?v=1798141155",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IX0198-001_PHCTH001_4X5-2000.webp?v=1798141155",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IX0198-001_PHCFH001_4X5-2000.webp?v=1798141155"
+    ],
+    "description": "Clean and supreme, the AJ3 returns with refined styling. Premium leather in the upper and nubuck elephant print overlays combine with visible Air cushioning and muted branding for a clean look. Leather and textiles in the upper provide dura",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 21995,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-3-retro-black-black-black-fire-red",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%203%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%203%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%203%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%203%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%203%20Retro%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-jordan-air-jordan-14-retro-chartreuse-lt-graphite-chartreuse-black",
+    "slug": "jordan-air-jordan-14-retro-chartreuse-lt-graphite-chartreuse-black",
+    "brand": "Jordan",
+    "model": "Air Jordan 14 Retro Chartreuse",
+    "colorway": "Lt Graphite / Chartreuse / Black",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IX0206-001_PHSRH000-2000_5d62fa6b-a64f-4854-b49b-c4a18c1fe60f.webp?v=1798446125",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IX0206-001_PHCTH001-2000.webp?v=1798120180",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IX0206-001_PHCFH001-2000.webp?v=1798120180"
+    ],
+    "description": "Staying true to its original 2005 release, the AJ14 \"Chartreuse\" colorway returns. Light Graphite leather lends a premium canvas for smooth black and bright green accents. Inspired by MJ's love for Italian sports cars, the sleek, hypersonic",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 19495,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-14-retro-chartreuse-lt-graphite-chartreuse-black",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%2014%20Retro%20Chartreuse%20Lt%20Graphite",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%2014%20Retro%20Chartreuse%20Lt%20Graphite",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%2014%20Retro%20Chartreuse%20Lt%20Graphite",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%2014%20Retro%20Chartreuse%20Lt%20Graphite",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%2014%20Retro%20Chartreuse%20Lt%20Graphite",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-jordan-air-jordan-4-retro-hang-time-deep-royal-blue-multi-color",
+    "slug": "jordan-air-jordan-4-retro-hang-time-deep-royal-blue-multi-color",
+    "brand": "Jordan",
+    "model": "Air Jordan 4 Retro Hang Time",
+    "colorway": "Deep Royal Blue / Multi / Color",
+    "category": "Lifestyle",
+    "palette": [
+      "#2f5fa6",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_IU4601-400_PHSRH000-2000.webp?v=1798446293",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IU4601-400_PHCTH001_4X5-2000.webp?v=1798120326",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_IU4601-400_PHCFH001_4X5-2000.webp?v=1798120326"
+    ],
+    "description": "Why walk on clouds when you can soar above them? MJ spent his career hanging in the air, waiting for his defenders to come down. Pure artistry. GOAT stuff. This AJ4 draws inspiration from his unrivaled hang time and the skies he winged acro",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 12495,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-4-retro-hang-time-deep-royal-blue-multi-color",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%204%20Retro%20Hang%20Time%20Deep%20Royal%20Blue",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%204%20Retro%20Hang%20Time%20Deep%20Royal%20Blue",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20Hang%20Time%20Deep%20Royal%20Blue",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%204%20Retro%20Hang%20Time%20Deep%20Royal%20Blue",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%204%20Retro%20Hang%20Time%20Deep%20Royal%20Blue",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-converse-chuck-taylor-all-star-metallic-twill-vintage-white-gold-black",
+    "slug": "converse-chuck-taylor-all-star-metallic-twill-vintage-white-gold-black",
+    "brand": "Converse",
+    "model": "Chuck Taylor All Star Metallic Twill",
+    "colorway": "Vintage White / Gold / Black",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9",
+      "#d9b441"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_eca7e926-0668-4557-a4fc-d6e701889f02.png?v=1798457750",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_11b0128a-904a-4466-b86e-6212b50bf1c2.png?v=1798457750",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_461fcd6a-925f-4c97-9164-db5f360adeac.png?v=1798457750"
+    ],
+    "description": "Dress them up or dress them down distressed Chucks are your next style staple. Metallic twill and gold hardware keep it luxe without losing your edge. Metallic twill upper for a unique look and feel OrthoLite cushioning helps provide consis",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 5499,
+        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-metallic-twill-vintage-white-gold-black",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Metallic%20Twill%20Vintage%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Metallic%20Twill%20Vintage%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Metallic%20Twill%20Vintage%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Metallic%20Twill%20Vintage%20White",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-converse-converse-first-string-chuck-taylor-canvas-beluga-black-marshmallow",
+    "slug": "converse-converse-first-string-chuck-taylor-canvas-beluga-black-marshmallow",
+    "brand": "Converse",
+    "model": "Converse First String Chuck Taylor Canvas",
+    "colorway": "Beluga / Black / Marshmallow",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_5d492012-d848-488a-8b49-327fa3c8b96d.png?v=1798458219",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_229232e7-cf5f-43bf-8b1d-a96e3ca3938c.png?v=1798458219",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_94fcd0ef-afe7-4020-9d31-af2cb2931204.png?v=1798458219"
+    ],
+    "description": "Like a wearable roadmap through the history of the Chuck Taylor All Star, Converse First String plucks the most iconic design cues from the last 100+ years and meticulously shapes them into the most refined Chucks possible. Complete with be",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 19999,
+        "url": "https://www.superkicks.in/products/converse-converse-first-string-chuck-taylor-canvas-beluga-black-marshmallow",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Converse%20Converse%20First%20String%20Chuck%20Taylor%20Canvas%20Beluga",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Converse%20Converse%20First%20String%20Chuck%20Taylor%20Canvas%20Beluga",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Converse%20Converse%20First%20String%20Chuck%20Taylor%20Canvas%20Beluga",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Converse%20Converse%20First%20String%20Chuck%20Taylor%20Canvas%20Beluga",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-converse-chuck-70-gore-tex-waterproof-suede-blonde-espresso-red-black",
+    "slug": "converse-chuck-70-gore-tex-waterproof-suede-blonde-espresso-red-black",
+    "brand": "Converse",
+    "model": "Chuck 70 Gore-Tex Waterproof Suede",
+    "colorway": "Blonde Espresso / Red / Black",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#c2362f"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_80063d57-7bbf-413b-96b9-1823fe02fefa.png?v=1798457987",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_11e67619-a1e1-4dac-99fd-5960e4518363.png?v=1798457987",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_254bb569-6630-420a-b70f-a07a10593bbe.png?v=1798457987"
+    ],
+    "description": "Don't let a little rain slow you down. These textured Chucks come weather ready, with unexpected waterproof tech to help keep your feet dry no matter how gnarly it gets out there. Hairy suede upper brings a fresh texture to liven any look O",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 8999,
+        "url": "https://www.superkicks.in/products/converse-chuck-70-gore-tex-waterproof-suede-blonde-espresso-red-black",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Converse%20Chuck%2070%20Gore-Tex%20Waterproof%20Suede%20Blonde%20Espresso",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%2070%20Gore-Tex%20Waterproof%20Suede%20Blonde%20Espresso",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%2070%20Gore-Tex%20Waterproof%20Suede%20Blonde%20Espresso",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%2070%20Gore-Tex%20Waterproof%20Suede%20Blonde%20Espresso",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-converse-chuck-taylor-all-star-industrial-zipper-egret-black-egret",
+    "slug": "converse-chuck-taylor-all-star-industrial-zipper-egret-black-egret",
+    "brand": "Converse",
+    "model": "Chuck Taylor All Star Industrial Zipper",
+    "colorway": "Egret / Black / Egret",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_33a6f9af-a493-427d-a41a-c0dfb47e5edb.png?v=1798457861",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_08a14dcc-54ac-43e7-b8d4-f76fe8e330e3.png?v=1798457861",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_9e753bd3-7141-44ff-ac3b-af0396df9c7b.png?v=1798457860"
+    ],
+    "description": "This Chuck Taylor All Star gets a subtly edgy upgrade thanks to zipper teeth detailing above the midsole. Smooth leather upper brings a luxe look and feel OrthoLite cushioning helps provide consistent underfoot comfort Zipper detail above m",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 5499,
+        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-industrial-zipper-egret-black-egret",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Industrial%20Zipper%20Egret",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Industrial%20Zipper%20Egret",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Industrial%20Zipper%20Egret",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Industrial%20Zipper%20Egret",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-converse-chuck-taylor-all-star-cozy-heavy-duty-brown-egret",
+    "slug": "converse-chuck-taylor-all-star-cozy-heavy-duty-brown-egret",
+    "brand": "Converse",
+    "model": "Chuck Taylor All Star Cozy",
+    "colorway": "Heavy Duty Brown / Egret",
+    "category": "Lifestyle",
+    "palette": [
+      "#6b4a2f",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_ca9a8316-098d-4f38-a0e2-746d769ec5a7.png?v=1798457305",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_f3cfb213-6ef2-4cf3-8b1b-03aa361f240c.png?v=1798457305",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_57076bd6-75d5-4e4d-8e09-46b3b6d8a274.png?v=1798457305"
+    ],
+    "description": "Look cozy, no matter the temp. Full-grain leather and a fuzzy interior come together for an ultra-plush look without the bulk. Full-grain leather for a luxe look and feel OrthoLite cushioning helps provide consistent underfoot comfort Fuzzy",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 5499,
+        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-cozy-heavy-duty-brown-egret",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Cozy%20Heavy%20Duty%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Cozy%20Heavy%20Duty%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Cozy%20Heavy%20Duty%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Cozy%20Heavy%20Duty%20Brown",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-converse-run-star-trainer-petal-pit-pothole-plum-egret",
+    "slug": "converse-run-star-trainer-petal-pit-pothole-plum-egret",
+    "brand": "Converse",
+    "model": "Run Star Trainer",
+    "colorway": "Petal Pit / Pothole Plum / Egret",
+    "category": "Lifestyle",
+    "palette": [
+      "#6b4a8a",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_55648909-d442-407d-801e-40eabd8dcf30.png?v=1798457161",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_1ccdc4d9-e743-4921-b8b0-df17ba9087e2.png?v=1798457161",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_2ddaaff8-ffc8-4ba1-ab23-d23c10a28535.png?v=1798457161"
+    ],
+    "description": "A celebration of sports, style, and heritage that's the Run Star Trainer. Sleek details and luxe cushioning pair well with all your favorite 'fits, day and night. That retro look, refined. A durable nylon upper with suede overlays and leath",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 6499,
+        "url": "https://www.superkicks.in/products/converse-run-star-trainer-petal-pit-pothole-plum-egret",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Converse%20Run%20Star%20Trainer%20Petal%20Pit",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Converse%20Run%20Star%20Trainer%20Petal%20Pit",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Converse%20Run%20Star%20Trainer%20Petal%20Pit",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Converse%20Run%20Star%20Trainer%20Petal%20Pit",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-converse-run-star-trainer-classic-ecru-papyrus-gum",
+    "slug": "converse-run-star-trainer-classic-ecru-papyrus-gum",
+    "brand": "Converse",
+    "model": "Run Star Trainer",
+    "colorway": "Classic Ecru / Papyrus / Gum",
+    "category": "Lifestyle",
+    "palette": [
+      "#e7dfcd",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_5.webp?v=1798456955",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_4.webp?v=1798456955",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_5.webp?v=1798456955"
+    ],
+    "description": "A celebration of sports, style, and heritage that's the Run Star Trainer. Sleek details and luxe cushioning pair well with all your favorite 'fits, day and night. That retro look, refined. A durable nylon upper with suede overlays and leath",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 6499,
+        "url": "https://www.superkicks.in/products/converse-run-star-trainer-classic-ecru-papyrus-gum",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Converse%20Run%20Star%20Trainer%20Classic%20Ecru",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Converse%20Run%20Star%20Trainer%20Classic%20Ecru",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Converse%20Run%20Star%20Trainer%20Classic%20Ecru",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Converse%20Run%20Star%20Trainer%20Classic%20Ecru",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
+      }
+    ]
+  },
+  {
     "id": "sk-converse-chuck-taylor-all-star-metallic-twill-bottom-of-the-barrel-black",
     "slug": "converse-chuck-taylor-all-star-metallic-twill-bottom-of-the-barrel-black",
     "brand": "Converse",
@@ -3775,9 +4479,10 @@
           "6",
           "7",
           "8",
-          "9"
+          "9",
+          "10"
         ],
-        "fetchedAt": "2026-12-28T10:34:26.286Z"
+        "fetchedAt": "2026-12-29T10:13:25.695Z"
       },
       {
         "retailerId": "nike",
@@ -5605,747 +6310,6 @@
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-11-24T13:02:04.148Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-air-max-95-big-bubble-premium-black-canyon-purple-dk-smoke-grey",
-    "slug": "nike-air-max-95-big-bubble-premium-black-canyon-purple-dk-smoke-grey",
-    "brand": "Nike",
-    "model": "Air Max 95 Big Bubble Premium",
-    "colorway": "Black / Canyon Purple / Dk Smoke Grey",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#9b9b94",
-      "#6b4a8a"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_2438f387-fe8d-49f2-a9a8-84c7fedba217.png?v=1795500103",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_f76bfa83-edd5-4d41-8c0d-1350f1872a8f.png?v=1795500104",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_463bbfd4-4fc4-454a-9e49-f82693634641.png?v=1795500103"
-    ],
-    "description": "Bigger. Bouncier. Air. Staying true to the original human anatomy-inspired design, rippling layers of synthetic leather and airy mesh stack for a gradient look. The larger Max Air units in the heel and forefoot highlight the supremely cushi",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 16995,
-        "url": "https://www.superkicks.in/products/nike-air-max-95-big-bubble-premium-black-canyon-purple-dk-smoke-grey",
-        "inStock": true,
-        "sizes": [
-          "6",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12"
-        ],
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-originals-d-o-n-issue-8-solar-turbo-core-black-gold-metallic",
-    "slug": "adidas-originals-d-o-n-issue-8-solar-turbo-core-black-gold-metallic",
-    "brand": "adidas",
-    "model": "D.O.N. Issue 8",
-    "colorway": "Solar Turbo / Core Black / Gold Metallic",
-    "category": "Basketball",
-    "palette": [
-      "#161616",
-      "#d9b441"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_67f0c4bf-4360-426d-aabb-319b5c5f8de1.png?v=1795439183",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_c9eaf2a4-4c03-43f7-ac0f-440a7a95e8de.png?v=1795439183",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_27d1564e-9f7f-4352-b069-391c4c6dc966.png?v=1795439183"
-    ],
-    "description": "The D.O.N. Issue 8 shoes are a bold statement in basketball footwear. Inspired by the energy of Donovan Mitchell, these shoes fuse comfort and style for athletes and fashion-lovers alike. They feature LightstrikePro technology, delivering l",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 11999,
-        "url": "https://www.superkicks.in/products/adidas-originals-d-o-n-issue-8-solar-turbo-core-black-gold-metallic",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-converse-chuck-taylor-all-star-black-egret-black",
-    "slug": "converse-chuck-taylor-all-star-black-egret-black",
-    "brand": "Converse",
-    "model": "Chuck Taylor All Star",
-    "colorway": "Black / Egret / Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_9fa91f48-ee13-4359-a7d7-e6f770656835.png?v=1795438557",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_0ddfe9cb-4a64-4ca7-bec0-7e1ecfecedb2.png?v=1795438557",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_fc00fc2a-cf5a-4fcc-8f65-ab94fba722c7.png?v=1795438557"
-    ],
-    "description": "A Chuck that’s as black as night. A black canvas upper, contrasts silver charms that stand out like the stars and moon in the night sky. Style them your way with between laces for a monochromic or contrasting pallet. Canvas upper for that c",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 4999,
-        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-black-egret-black",
-        "inStock": true,
-        "sizes": [
-          "4"
-        ],
-        "fetchedAt": "2026-12-26T09:13:40.569Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-jordan-jordan-3-retro-santa-td-university-red-metallic-gold-white",
-    "slug": "jordan-jordan-3-retro-santa-td-university-red-metallic-gold-white",
-    "brand": "Jordan",
-    "model": "Jordan 3 Retro Santa (Td)",
-    "colorway": "University Red / Metallic Gold / White",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#c2362f",
-      "#d9b441"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_7304fa95-e70c-40d6-a71c-73f5f1fb81f3.png?v=1795161454",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_3bd372c3-235f-4155-b691-047c5cb7a61e.png?v=1795161454",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_b6e0ad35-257a-4ef1-bf0f-4d215ec8f3ed.png?v=1795161454"
-    ],
-    "description": "Suited up like Santa, the University Red upper comes with white and black highlights, while a gilded Jumpman on the heel ushers in the magical season. A plush boot-like lining wraps your feet like presents. Sneak a peek inside, the sockline",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 5695,
-        "url": "https://www.superkicks.in/products/jordan-jordan-3-retro-santa-td-university-red-metallic-gold-white",
-        "inStock": true,
-        "sizes": [
-          "7.5",
-          "8.5",
-          "9.5"
-        ],
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-jordan-jordan-3-retro-santa-ps-university-red-metallic-gold-white",
-    "slug": "jordan-jordan-3-retro-santa-ps-university-red-metallic-gold-white",
-    "brand": "Jordan",
-    "model": "Jordan 3 Retro Santa (Ps)",
-    "colorway": "University Red / Metallic Gold / White",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#c2362f",
-      "#d9b441"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_66c9ec58-9c4a-4777-8940-94dda88458b1.png?v=1795163561",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_daa6863d-749d-4e81-981c-0c5a06e4f781.png?v=1795163561",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_3a57c12c-37a0-4e3a-bb9e-9009b109e8c4.png?v=1795163562"
-    ],
-    "description": "Suited up like Santa, the University Red upper comes with white and black highlights, while a gilded Jumpman on the heel ushers in the magical season. A plush boot-like lining wraps your feet like presents. Sneak a peek inside, the sockline",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 6695,
-        "url": "https://www.superkicks.in/products/jordan-jordan-3-retro-santa-ps-university-red-metallic-gold-white",
-        "inStock": true,
-        "sizes": [
-          "13",
-          "1",
-          "2"
-        ],
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Jordan%20Jordan%203%20Retro%20Santa%20(Ps)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Jordan%20Jordan%203%20Retro%20Santa%20(Ps)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Jordan%20Jordan%203%20Retro%20Santa%20(Ps)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Jordan%20Jordan%203%20Retro%20Santa%20(Ps)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Jordan%20Jordan%203%20Retro%20Santa%20(Ps)%20University%20Red",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-nike-air-more-uptempo-se-coconut-milk-sail-metallic-gold",
-    "slug": "nike-nike-air-more-uptempo-se-coconut-milk-sail-metallic-gold",
-    "brand": "Nike",
-    "model": "Nike Air More Uptempo Se",
-    "colorway": "Coconut Milk / Sail / Metallic Gold",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#d9b441"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_d7ebe854-6b9d-4798-a409-46300f922037.png?v=1795004708",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_2b7cfa48-cd29-41f2-8c2c-9ea08660e3c1.png?v=1795004708",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_58333737-9963-46a1-8888-4c11f163f753.png?v=1795004708"
-    ],
-    "description": "More than perhaps any other silhouette, the Air More Uptempo encapsulates '90s basketball flavor at its finest. Big and loud, the unapologetic design represents a hybrid of style and innovation that made major waves when it debuted—and stil",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 17495,
-        "url": "https://www.superkicks.in/products/nike-nike-air-more-uptempo-se-coconut-milk-sail-metallic-gold",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "5",
-          "6"
-        ],
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Nike%20Air%20More%20Uptempo%20Se%20Coconut%20Milk",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Nike%20Air%20More%20Uptempo%20Se%20Coconut%20Milk",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Nike%20Air%20More%20Uptempo%20Se%20Coconut%20Milk",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Nike%20Air%20More%20Uptempo%20Se%20Coconut%20Milk",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Nike%20Air%20More%20Uptempo%20Se%20Coconut%20Milk",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-gully-labs-gully-number-001-baaz-faris-black-1",
-    "slug": "gully-labs-gully-number-001-baaz-faris-black-1",
-    "brand": "Gully Labs",
-    "model": "Gully Number 001",
-    "colorway": "Baaz Faris Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_d2773a7a-bf28-4afb-8f77-0e67b343bc0c.png?v=1774875766",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_f23e452b-2ae8-42c5-ae9e-156a18e62522.png?v=1774875766",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_35a2b15b-eb6d-4022-bc30-66998621b355.png?v=1774875766"
-    ],
-    "description": "Introducing Gully Number 001 - Baaz Faris Black The Baaz Faris Black is made for dancers, skaters and folks who are always on the move. Features: Baaz embroidery on back tab Suede toe and vamp for durability Canvas strip crafted Baaz trail ",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 4290,
-        "mrp": 4990,
-        "url": "https://www.superkicks.in/products/gully-labs-gully-number-001-baaz-faris-black-1",
-        "inStock": true,
-        "sizes": [
-          "3",
-          "4",
-          "5",
-          "6",
-          "7",
-          "8"
-        ],
-        "fetchedAt": "2026-11-21T10:25:02.374Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Gully%20Labs%20Gully%20Number%20001%20Baaz%20Faris%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Gully%20Labs%20Gully%20Number%20001%20Baaz%20Faris%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Gully%20Labs%20Gully%20Number%20001%20Baaz%20Faris%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Gully%20Labs%20Gully%20Number%20001%20Baaz%20Faris%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-air-force-1-07-plaid-black-black-tough-red-white",
-    "slug": "nike-air-force-1-07-plaid-black-black-tough-red-white",
-    "brand": "Nike",
-    "model": "Air Force 1 '07 Plaid",
-    "colorway": "Black / Black / Tough Red / White",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#c2362f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_13f1d844-54c2-4ed2-a4ce-4a42e8187200.png?v=1795162702",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_17f566f8-e854-4963-b076-c4ebc78e2018.png?v=1795162702",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_5b05f282-59fe-4c6c-8b71-9764dcf9dfb4.png?v=1795162702"
-    ],
-    "description": "Comfortable, durable and timeless—it’s number one for a reason. As if you could resist this Air Force 1, which pairs its classic silhouette with plaid textiles for a preppy twist. Genuine leather and textile upper with perforated toe box is",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 10995,
-        "url": "https://www.superkicks.in/products/nike-air-force-1-07-plaid-black-black-tough-red-white",
-        "inStock": true,
-        "sizes": [
-          "3",
-          "4",
-          "5",
-          "6",
-          "7"
-        ],
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Force%201%20'07%20Plaid%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Air%20Force%201%20'07%20Plaid%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Force%201%20'07%20Plaid%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Force%201%20'07%20Plaid%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Force%201%20'07%20Plaid%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-air-force-1-07-black-black-black-shoes-for-men",
-    "slug": "air-force-1-07-black-black-black-shoes-for-men",
-    "brand": "Nike",
-    "model": "Air Force 1 '07",
-    "colorway": "Black / Black / Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/CW2288-001_1.jpg?v=1779089827",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/CW2288-001_4.jpg?v=1779089827",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/CW2288-001_5.jpg?v=1779089827"
-    ],
-    "description": "The radiance lives on in the Nike Air Force 1 ’07, the b-ball OG that puts a fresh spin on what you know best: durably stitched overlays, clean finishes and the perfect amount of flash to make you shine. The stitched overlays on the upper a",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 7495,
-        "url": "https://www.superkicks.in/products/air-force-1-07-black-black-black-shoes-for-men",
-        "inStock": true,
-        "sizes": [
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-18T08:58:04.728Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Force%201%20'07%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Air%20Force%201%20'07%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Force%201%20'07%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Force%201%20'07%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Force%201%20'07%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-air-force-1-07-white-white-white",
-    "slug": "nike-air-force-1-07-white-white-white",
-    "brand": "Nike",
-    "model": "Air Force 1 '07",
-    "colorway": "White / White / White",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#161616"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_3c83d254-0730-4068-9a19-d8a19f1c891e.png?v=1779089649",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_dba31b52-2242-4c0e-80ca-64e7182afc5e.png?v=1779089648",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_29e0a91e-ba20-406e-81f0-20413a11cf94.png?v=1779089649"
-    ],
-    "description": "The radiance lives on in the Nike Air Force 1 ’07, the b-ball OG that puts a fresh spin on what you know best: durable stitched overlays, clean finishes, and the perfect amount of flash to make you shine.",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 7495,
-        "url": "https://www.superkicks.in/products/nike-air-force-1-07-white-white-white",
-        "inStock": true,
-        "sizes": [
-          "6",
-          "7",
-          "8",
-          "9",
-          "10",
-          "11",
-          "12"
-        ],
-        "fetchedAt": "2026-12-21T09:52:35.219Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Force%201%20'07%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Air%20Force%201%20'07%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Force%201%20'07%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Force%201%20'07%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Force%201%20'07%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-20T10:41:58.558Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-air-force-1-07-se-premium-sail-metallic-gold-black-gum-light-brown",
-    "slug": "nike-air-force-1-07-se-premium-sail-metallic-gold-black-gum-light-brown",
-    "brand": "Nike",
-    "model": "Air Force 1 '07 Se Premium",
-    "colorway": "Sail / Metallic Gold / Black / Gum Light Brown",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#e7dfcd"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_7038af62-faed-429f-ba03-eac5a0f15bb3.png?v=1794984505",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_1799ce59-ecd7-4278-b57f-655983e733a2.png?v=1794984506",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_4a31d5fc-3545-424f-95bc-0853cdf0f513.png?v=1794984505"
-    ],
-    "description": "Comfortable, durable and timeless—it’s number one for a reason. This Air Force 1 pairs its classic silhouette with a leather upper and metallic details for a premium look and feel. Premium leather upper with perforated toe box is breathable",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 10995,
-        "url": "https://www.superkicks.in/products/nike-air-force-1-07-se-premium-sail-metallic-gold-black-gum-light-brown",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "5"
-        ],
-        "fetchedAt": "2026-12-24T09:36:45.232Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Force%201%20'07%20Se%20Premium%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Air%20Force%201%20'07%20Se%20Premium%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Force%201%20'07%20Se%20Premium%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Force%201%20'07%20Se%20Premium%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Force%201%20'07%20Se%20Premium%20Sail",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-19T10:52:40.592Z"
       }
     ]
   }
