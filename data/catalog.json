@@ -1,5 +1,279 @@
 [
   {
+    "id": "sk-nike-dunk-low-ivory-coral-stardust-white",
+    "slug": "nike-dunk-low-ivory-coral-stardust-white",
+    "brand": "Nike",
+    "model": "Dunk Low",
+    "colorway": "Ivory / Coral Stardust / White",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#161616"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_32dee08b-bf39-4b9c-a80d-4ad38c44b252.png?v=1798551428",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_8f1a6a51-a3d8-446d-afd5-1fd327ff18a9.png?v=1798551428",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_dc99ee3c-3b0d-4787-b94e-395cbf9e2722.png?v=1798551428"
+    ],
+    "description": "Perforations on the toes add breathability. More Details Low collar Synthetic leather upper with lace details Foam midsole Rubber outsole",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 9995,
+        "url": "https://www.superkicks.in/products/nike-dunk-low-ivory-coral-stardust-white",
+        "inStock": true,
+        "sizes": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Dunk%20Low%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Dunk%20Low%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Dunk%20Low%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Dunk%20Low%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Dunk%20Low%20Ivory",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-air-force-1-07-se-black-tawny-metallic-gold",
+    "slug": "nike-air-force-1-07-se-black-tawny-metallic-gold",
+    "brand": "Nike",
+    "model": "Air Force 1 '07 Se",
+    "colorway": "Black / Tawny / Metallic Gold",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#d9b441"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_4d5d6a3f-8c74-49a2-b4ca-f9db022cfda4.png?v=1798551365",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_6d0aa66b-bb61-46ee-8f83-afb86a6c8347.png?v=1798551365",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_a233b872-f6d8-4e06-a96b-eef64690e971.png?v=1798551365"
+    ],
+    "description": "Comfortable, durable and timeless—it’s number one for a reason. This Air Force 1 pairs its classic silhouette with a mix of real and synthetic leather—topped with shoelery—for a charming look. Mixed leather upper with perforated toe box is ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 9995,
+        "url": "https://www.superkicks.in/products/nike-air-force-1-07-se-black-tawny-metallic-gold",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Force%201%20'07%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Air%20Force%201%20'07%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Force%201%20'07%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Force%201%20'07%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Force%201%20'07%20Se%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-air-max-90-phantom-hyper-pink-black",
+    "slug": "nike-air-max-90-phantom-hyper-pink-black",
+    "brand": "Nike",
+    "model": "Air Max 90",
+    "colorway": "Phantom / Hyper Pink / Black",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#e093a6"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_67bcb9e8-96ab-4962-8ef9-429e6071c85b.png?v=1798551510",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_75369415-5909-4372-9298-f3215bcffa1b.png?v=1798551510",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_c6d8568f-2567-4aed-9857-4d4d9f4b3ee1.png?v=1798551510"
+    ],
+    "description": "Plush and comfortable, Max Air cushioning has just the right amount of support. More Details Low collar Textile upper with suede accents Foam midsole Rubber outsole",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 12995,
+        "url": "https://www.superkicks.in/products/nike-air-max-90-phantom-hyper-pink-black",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6",
+          "7"
+        ],
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Max%2090%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Air%20Max%2090%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Max%2090%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Max%2090%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Max%2090%20Phantom",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-adidas-bw-army-supcol-supcol-gum4",
+    "slug": "adidas-bw-army-supcol-supcol-gum4",
+    "brand": "adidas",
+    "model": "Bw Army",
+    "colorway": "Oliva / Gum",
+    "category": "Lifestyle",
+    "palette": [
+      "#e7dfcd",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/28_66e67778-2e5b-4168-9db7-7294416aa298.png?v=1798536420",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_0d923da0-0ac4-41cc-8063-3a2aba423151.png?v=1798536420",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_1de9f25c-c8cf-4b3a-9f18-fbf79ea95aa4.png?v=1798536420"
+    ],
+    "description": "True to the original German Army Trainer, the Adidas BW Army \"Supplier Colour\" retains a low-cut silhouette with a very slim profile, a T-shaped panel at the front of the foot, and layered reinforcements on the upper, but without the three ",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 14999,
+        "url": "https://www.superkicks.in/products/adidas-bw-army-supcol-supcol-gum4",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20Bw%20Army%20Oliva",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20Bw%20Army%20Oliva",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20Bw%20Army%20Oliva",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20Bw%20Army%20Oliva",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20Bw%20Army%20Oliva",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
+      }
+    ]
+  },
+  {
     "id": "sk-nike-sb-air-force-1-black-black-black-anthracite",
     "slug": "nike-sb-air-force-1-black-black-black-anthracite",
     "brand": "Nike",
@@ -11,9 +285,9 @@
       "#f4f1e9"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM8517-002_PHSRH000-2000.webp?v=1798536269",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCTH001_4X5-2000.webp?v=1798362760",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCFH001_4X5-2000.webp?v=1798362760"
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM8517-002_PHSRH000-2000_f294e240-4a8c-4947-a51d-0885f2f7e1d5.webp?v=1798614262",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCTH001_4X5-2000_a695fea2-228a-43fd-ac44-98fc539a5467.webp?v=1798614285",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCFH001_4X5-2000_afc2090a-007b-49cb-9613-74106712ec9f.webp?v=1798614285"
     ],
     "description": "The classic ‘80s construction of the Air Force 1 is retooled to suit your skateboarding needs. A plush collar adds extra padding around the ankle, and a premium nubuck upper creates a bold yet versatile look. Smooth sidewalls and accents ma",
     "offers": [
@@ -21,9 +295,15 @@
         "retailerId": "superkicks",
         "price": 10295,
         "url": "https://www.superkicks.in/products/nike-sb-air-force-1-black-black-black-anthracite",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-12-29T10:13:25.695Z"
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
       },
       {
         "retailerId": "nike",
@@ -5081,10 +5361,9 @@
           "7",
           "8",
           "9",
-          "10",
           "11"
         ],
-        "fetchedAt": "2026-12-12T17:30:04.292Z"
+        "fetchedAt": "2026-12-30T10:04:06.993Z"
       },
       {
         "retailerId": "amazon",
@@ -6049,267 +6328,6 @@
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-12-05T11:18:12.802Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-jordan-air-jordan-10-retro-sacramento-black-metallic-silver-dark-concord",
-    "slug": "jordan-air-jordan-10-retro-sacramento-black-metallic-silver-dark-concord",
-    "brand": "Jordan",
-    "model": "Air Jordan 10 Retro Sacramento",
-    "colorway": "Black / Metallic Silver / Dark Concord",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#9b9b94"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/J10_03_side-lateral.png?v=1795770431",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/J10_05_top.png?v=1795770431",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/J10_01_front-3q.png?v=1795770431"
-    ],
-    "description": "Designed by Tinker Hatfield during MJ's first retirement, the AJ10 made its way onto the court when His Airness returned to the hardwood. Originally released in 1995 as part of the City Pack, this retro pair brings inspiration from Sacramen",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 18395,
-        "url": "https://www.superkicks.in/products/jordan-air-jordan-10-retro-sacramento-black-metallic-silver-dark-concord",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-30T12:35:26.107Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-pw-adistar-jellyfish-carbon-cblack-carbon",
-    "slug": "adidas-pw-adistar-jellyfish-carbon-cblack-carbon",
-    "brand": "adidas",
-    "model": "Pw Adistar Jellyfish",
-    "colorway": "Carbon / Cblack / Carbon",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_a992109b-13a4-4f71-a750-e6b6995b6685.png?v=1794985713",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_cb07242b-da6f-4863-9f37-2220e608d2db.png?v=1794985713",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_530999b3-82c8-4c3f-97ca-097cdc063df9.png?v=1794985713"
-    ],
-    "description": "The Virginia Adistar Jellyfish by Pharrell evolves adidas Originals with sculptural clarity and everyday function. The upper, built from textiles and synthetics, offers lightweight structure with an architectural edge. Underfoot, a rubber o",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 29999,
-        "url": "https://www.superkicks.in/products/adidas-pw-adistar-jellyfish-carbon-cblack-carbon",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-11-28T11:03:29.526Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-27T11:32:59.218Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-nike-air-max-muse-satin-ridgerock-metallic-silver-ridgerock",
-    "slug": "nike-air-max-muse-satin-ridgerock-metallic-silver-ridgerock",
-    "brand": "Nike",
-    "model": "Air Max Muse Satin",
-    "colorway": "Ridgerock / Metallic Silver / Ridgerock",
-    "category": "Lifestyle",
-    "palette": [
-      "#9b9b94",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_828918f5-0d60-4339-a91d-21ddd756585a.png?v=1795522957",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_b95dd26b-6e2f-40cb-beac-9be11129a6e2.png?v=1795522957",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_eaf98368-7fd1-405a-8893-56d47ec44c30.png?v=1795522957"
-    ],
-    "description": "The Air Max Muse is a bold, futuristic addition to the Air Max family. Its exaggerated proportions, sleek finishes and unexpectedly high arch showcase the shoe’s namesake Air technology. Get ready. A new era of expression is here. Satin upp",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 14995,
-        "url": "https://www.superkicks.in/products/nike-air-max-muse-satin-ridgerock-metallic-silver-ridgerock",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "5",
-          "6"
-        ],
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-asics-gel-kayano-14-carrier-grey-black",
-    "slug": "asics-gel-kayano-14-carrier-grey-black",
-    "brand": "Asics",
-    "model": "Gel-Kayano 14",
-    "colorway": "Carrier Grey / Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#9b9b94"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_b598af28-0330-4c77-9940-6da9ff140595.jpg?v=1788516574",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_7f4e7aa5-5c90-4062-b9d7-53b81c5bcd43.jpg?v=1788516575",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/6_efb8279b-3161-45d9-add7-93de19e1a66e.jpg?v=1788516574"
-    ],
-    "description": "The GEL-KAYANO™ 14 sneaker resurfaces with its late 2000s aesthetic as a nod to our storied GEL-KAYANO™ series. Reinterpreting the shoe's performance capabilities with updated materials and componentry, this version became the first iterati",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 13999,
-        "url": "https://www.superkicks.in/products/asics-gel-kayano-14-carrier-grey-black",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Asics%20Gel-Kayano%2014%20Carrier%20Grey",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Asics%20Gel-Kayano%2014%20Carrier%20Grey",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Asics%20Gel-Kayano%2014%20Carrier%20Grey",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Asics%20Gel-Kayano%2014%20Carrier%20Grey",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-24T13:02:04.148Z"
       }
     ]
   }
