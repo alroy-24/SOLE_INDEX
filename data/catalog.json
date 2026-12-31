@@ -92,12 +92,13 @@
         "url": "https://www.superkicks.in/products/nike-air-force-1-07-se-black-tawny-metallic-gold",
         "inStock": true,
         "sizes": [
+          "3",
           "4",
           "5",
           "6",
           "7"
         ],
-        "fetchedAt": "2026-12-30T10:04:06.993Z"
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
       },
       {
         "retailerId": "nike",
@@ -160,12 +161,13 @@
         "url": "https://www.superkicks.in/products/nike-air-max-90-phantom-hyper-pink-black",
         "inStock": true,
         "sizes": [
+          "3",
           "4",
           "5",
           "6",
           "7"
         ],
-        "fetchedAt": "2026-12-30T10:04:06.993Z"
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
       },
       {
         "retailerId": "nike",
@@ -285,9 +287,9 @@
       "#f4f1e9"
     ],
     "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM8517-002_PHSRH000-2000_f294e240-4a8c-4947-a51d-0885f2f7e1d5.webp?v=1798614262",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCTH001_4X5-2000_a695fea2-228a-43fd-ac44-98fc539a5467.webp?v=1798614285",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCFH001_4X5-2000_afc2090a-007b-49cb-9613-74106712ec9f.webp?v=1798614285"
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/AURORA_HM8517-002_PHSRH000-2000_40383162-ba50-4811-8754-e6d3659e0553.webp?v=1798637465",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCTH001_4X5-2000_2fed609a-1417-4c32-bf52-bff56195b532.webp?v=1798637450",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/D6_HM8517-002_PHCFH001_4X5-2000_10570b14-8532-4c5f-b8a6-f54a2934597c.webp?v=1798637450"
     ],
     "description": "The classic ‘80s construction of the Air Force 1 is retooled to suit your skateboarding needs. A plush collar adds extra padding around the ankle, and a premium nubuck upper creates a bold yet versatile look. Smooth sidewalls and accents ma",
     "offers": [
@@ -4149,10 +4151,9 @@
         "sizes": [
           "7",
           "8",
-          "10",
           "11"
         ],
-        "fetchedAt": "2026-12-27T09:37:42.868Z"
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
       },
       {
         "retailerId": "nike",
@@ -4870,73 +4871,6 @@
     ]
   },
   {
-    "id": "sk-nike-vomero-plus-white-metallic-silver-bleached-lilac",
-    "slug": "nike-vomero-plus-white-metallic-silver-bleached-lilac",
-    "brand": "Nike",
-    "model": "Vomero Plus",
-    "colorway": "White / Metallic Silver / Bleached Lilac",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#9b9b94"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_10_HV8154-110-PHSRH001-4X5.webp?v=1796637010",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_13_HV8154-110-PHCTH001-4X5.webp?v=1796637010",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_2_HV8154-110-PHCFH001-4X5.webp?v=1796637010"
-    ],
-    "description": "A tall stack of responsive, light foam offers next-level cushioning. Take maximum cushioning to the next level with the Vomero Plus. It provides an ultra-comfortable ride for every day runs thanks to a mountainous stack of full-length ZoomX",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 15295,
-        "url": "https://www.superkicks.in/products/nike-vomero-plus-white-metallic-silver-bleached-lilac",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "5",
-          "6"
-        ],
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "nike",
-        "url": "https://www.nike.com/in/w?q=Nike%20Vomero%20Plus%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Nike%20Vomero%20Plus%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Nike%20Vomero%20Plus%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Nike%20Vomero%20Plus%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Nike%20Vomero%20Plus%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-09T15:41:10.932Z"
-      }
-    ]
-  },
-  {
     "id": "sk-adidas-pw-adistar-jellyfish-auburn-timber-yellow",
     "slug": "adidas-pw-adistar-jellyfish-auburn-timber-yellow",
     "brand": "adidas",
@@ -5206,192 +5140,6 @@
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-12-08T13:46:19.931Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-adizero-evo-sl-laceless-lightstrikepro-alumina-supplier-colour-charcoal",
-    "slug": "adidas-adizero-evo-sl-laceless-lightstrikepro-alumina-supplier-colour-charcoal",
-    "brand": "adidas",
-    "model": "Adizero Evo Sl Laceless Lightstrikepro",
-    "colorway": "Alumina / Supplier Colour / Charcoal",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_43_Adizero_EVO_SL_Laceless_LIGHTSTRIKEPRO_Running_Shoes_Beige_HQ7979_01_00_standard.webp?v=1796281684",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_20_Adizero_EVO_SL_Laceless_LIGHTSTRIKEPRO_Running_Shoes_Beige_HQ7979_02_standard_hover.webp?v=1796281684",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_23_Adizero_EVO_SL_Laceless_LIGHTSTRIKEPRO_Running_Shoes_Beige_HQ7979_04_standard.webp?v=1796281684"
-    ],
-    "description": "Break boundaries with the Adizero Evo SL Laceless LightstrikePro Running Shoes, inspired by the record-breaking EVO 1. Whether you're training or racing, these shoes are engineered for pace and comfort on the road. Designed for runners who ",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 16999,
-        "url": "https://www.superkicks.in/products/adidas-adizero-evo-sl-laceless-lightstrikepro-alumina-supplier-colour-charcoal",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Alumina",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Alumina",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Alumina",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Alumina",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Alumina",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-05T11:18:12.802Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-puma-x-represent-deviate-pure-nitro-black",
-    "slug": "puma-x-represent-deviate-pure-nitro-black",
-    "brand": "Puma",
-    "model": "X Represent Deviate Pure Nitro",
-    "colorway": "Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/315046-01-14_805e0686-3204-463c-a8c2-cff0084bc06c.webp?v=1796113851",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/315046-01-12_ccbf0241-8e8d-4c78-b510-d560c37c40da.webp?v=1796113851",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/315046-01-11_48942e27-d92e-4e94-971d-6653dbf097f5.webp?v=1796113851"
-    ],
-    "description": "The Puma x Represent Deviate Pure NITRO brings together running innovation and contemporary streetwear aesthetics. Featuring a breathable black mesh upper with contrasting cream details, this collaborative silhouette combines a bold design ",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 14999,
-        "url": "https://www.superkicks.in/products/puma-x-represent-deviate-pure-nitro-black",
-        "inStock": false,
-        "sizes": [],
-        "fetchedAt": "2026-12-28T10:34:26.286Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Puma%20X%20Represent%20Deviate%20Pure%20Nitro%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Puma%20X%20Represent%20Deviate%20Pure%20Nitro%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Puma%20X%20Represent%20Deviate%20Pure%20Nitro%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Puma%20X%20Represent%20Deviate%20Pure%20Nitro%20Black",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-puma-x-represent-deviate-nitro-elite-4-alpine-snow-puma-black",
-    "slug": "puma-x-represent-deviate-nitro-elite-4-alpine-snow-puma-black",
-    "brand": "Puma",
-    "model": "X Represent Deviate Nitro Elite 4",
-    "colorway": "Alpine Snow / Puma Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#2f6f4e"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/315048-01-14_813b1e8c-877a-4431-b13e-38c1d0802e38.webp?v=1796113739",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/315048-01-12_1f7dba34-fa7a-4666-baf2-8a95432f5b1d.webp?v=1796113739",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/315048-01-11_a0c8e05d-de27-4c98-acbe-7295d11f04bf.webp?v=1796113739"
-    ],
-    "description": "From the PUMA x REPRESENT collection comes the ultimate all-around running shoe for all runners. The Deviate Nitro Elite 3 is a lightweight running shoe redesigned for propulsion. It combines speed and stability, while offering a lightweigh",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 21999,
-        "url": "https://www.superkicks.in/products/puma-x-represent-deviate-nitro-elite-4-alpine-snow-puma-black",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "11"
-        ],
-        "fetchedAt": "2026-12-30T10:04:06.993Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=Puma%20X%20Represent%20Deviate%20Nitro%20Elite%204%20Alpine%20Snow",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=Puma%20X%20Represent%20Deviate%20Nitro%20Elite%204%20Alpine%20Snow",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=Puma%20X%20Represent%20Deviate%20Nitro%20Elite%204%20Alpine%20Snow",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=Puma%20X%20Represent%20Deviate%20Nitro%20Elite%204%20Alpine%20Snow",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-01T20:05:13.635Z"
       }
     ]
   },
@@ -5716,214 +5464,6 @@
     ]
   },
   {
-    "id": "sk-adidas-adizero-evo-sl-laceless-lightstrikepro-halo-silver-solar-aqua-core-black",
-    "slug": "adidas-adizero-evo-sl-laceless-lightstrikepro-halo-silver-solar-aqua-core-black",
-    "brand": "adidas",
-    "model": "Adizero Evo Sl Laceless Lightstrikepro",
-    "colorway": "Halo Silver / Solar Aqua / Core Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#9b9b94",
-      "#2f5fa6"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_19_Adizero_EVO_SL_Laceless_LIGHTSTRIKEPRO_Running_Shoes_Grey_HQ7981_01_00_standard.webp?v=1796205695",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_21_Adizero_EVO_SL_Laceless_LIGHTSTRIKEPRO_Running_Shoes_Grey_HQ7981_02_standard_hover.webp?v=1796205695",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_42_Adizero_EVO_SL_Laceless_LIGHTSTRIKEPRO_Running_Shoes_Grey_HQ7981_04_standard.webp?v=1796205695"
-    ],
-    "description": "Break boundaries with the Adizero Evo SL Laceless LightstrikePro Running Shoes, inspired by the record-breaking EVO 1. Whether you're training or racing, these shoes are engineered for pace and comfort on the road. Designed for runners who ",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 16999,
-        "url": "https://www.superkicks.in/products/adidas-adizero-evo-sl-laceless-lightstrikepro-halo-silver-solar-aqua-core-black",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10",
-          "11"
-        ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Halo%20Silver",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Halo%20Silver",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Halo%20Silver",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Halo%20Silver",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Adizero%20Evo%20Sl%20Laceless%20Lightstrikepro%20Halo%20Silver",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-adidas-adizero-evo-sl-laceless-cream-white-vapor-grey-metallic-wonder-taupe",
-    "slug": "adidas-adidas-adizero-evo-sl-laceless-cream-white-vapor-grey-metallic-wonder-taupe",
-    "brand": "adidas",
-    "model": "Adidas Adizero Evo Sl Laceless",
-    "colorway": "Cream White / Vapor Grey Metallic / Wonder Taupe",
-    "category": "Lifestyle",
-    "palette": [
-      "#f4f1e9",
-      "#e7dfcd",
-      "#9b9b94"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_22_adidas-adizero-evo-sl-laceless-cream-whitevapor-grey-metallic-wonder-taupe-6b0921175c859.webp?v=1796204861",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_23_adidas-adizero-evo-sl-laceless-cream-whitevapor-grey-metallic-wonder-taupe-6b092117700b4.webp?v=1796204861",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_24_adidas-adizero-evo-sl-laceless-cream-whitevapor-grey-metallic-wonder-taupe-6b09211779fdb.webp?v=1796204861"
-    ],
-    "description": "All the speed without the laces. The adidas Adizero EVO SL gets a slip-on makeover, taking the performance technology of one of adidas' most popular running silhouettes and giving it a cleaner, more streamlined look. Dressed in understated ",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 16999,
-        "url": "https://www.superkicks.in/products/adidas-adidas-adizero-evo-sl-laceless-cream-white-vapor-grey-metallic-wonder-taupe",
-        "inStock": true,
-        "sizes": [
-          "4",
-          "5",
-          "6",
-          "7"
-        ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Adidas%20Adizero%20Evo%20Sl%20Laceless%20Cream%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Adidas%20Adizero%20Evo%20Sl%20Laceless%20Cream%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Adidas%20Adizero%20Evo%20Sl%20Laceless%20Cream%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Adidas%20Adizero%20Evo%20Sl%20Laceless%20Cream%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Adidas%20Adizero%20Evo%20Sl%20Laceless%20Cream%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      }
-    ]
-  },
-  {
-    "id": "sk-adidas-adizero-evo-sl-exo-core-white-utility-black-grey-two",
-    "slug": "adidas-adizero-evo-sl-exo-core-white-utility-black-grey-two",
-    "brand": "adidas",
-    "model": "Adizero Evo Sl Exo",
-    "colorway": "Core White / Utility Black / Grey Two",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#f4f1e9",
-      "#9b9b94"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_163_0000_KJ0430.webp?v=1796199752",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_24_ADIZERO_EVO_SL_EXO_Shoes_White_KJ0430_HM5.webp?v=1796199752",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/imgi_106_KJ0430-2.webp?v=1796199752"
-    ],
-    "description": "When it comes to pushing boundaries, these lightweight trainers are designed to keep you out in front. Engineered for a responsive running experience, they’re crafted with performance and comfort in mind. Light makes fast. Adidas Lightstrik",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 15999,
-        "url": "https://www.superkicks.in/products/adidas-adizero-evo-sl-exo-core-white-utility-black-grey-two",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "8",
-          "9",
-          "10"
-        ],
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Adizero%20Evo%20Sl%20Exo%20Core%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Adizero%20Evo%20Sl%20Exo%20Core%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Adizero%20Evo%20Sl%20Exo%20Core%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Adizero%20Evo%20Sl%20Exo%20Core%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Adizero%20Evo%20Sl%20Exo%20Core%20White",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-12-03T01:15:36.437Z"
-      }
-    ]
-  },
-  {
     "id": "sk-nike-dunk-low-retro-blue-void-grey-fog-fir-sail",
     "slug": "nike-dunk-low-retro-blue-void-grey-fog-fir-sail",
     "brand": "Nike",
@@ -6199,72 +5739,6 @@
     ]
   },
   {
-    "id": "sk-adidas-hyperboost-ephr-lt-brown-dark-brown-core-black",
-    "slug": "adidas-hyperboost-ephr-lt-brown-dark-brown-core-black",
-    "brand": "adidas",
-    "model": "Hyperboost Ephr Lt",
-    "colorway": "Brown / Dark Brown / Core Black",
-    "category": "Lifestyle",
-    "palette": [
-      "#161616",
-      "#6b4a2f"
-    ],
-    "images": [
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/LC0512_01_side.webp?v=1796107527",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/LC0512_02_top.webp?v=1796107527",
-      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/LC0512_04_front.webp?v=1796107527"
-    ],
-    "description": "Look to the future with confidence in the Hyperboost EPHR LT Shoes. Designed for those who move between worlds, these shoes combine a clean, modern silhouette with advanced adidas innovation, offering a new perspective on streetwear. The mo",
-    "offers": [
-      {
-        "retailerId": "superkicks",
-        "price": 15999,
-        "url": "https://www.superkicks.in/products/adidas-hyperboost-ephr-lt-brown-dark-brown-core-black",
-        "inStock": true,
-        "sizes": [
-          "7",
-          "12"
-        ],
-        "fetchedAt": "2026-12-27T09:37:42.868Z"
-      },
-      {
-        "retailerId": "adidas",
-        "url": "https://www.adidas.co.in/search?q=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-29T11:12:03.895Z"
-      },
-      {
-        "retailerId": "amazon",
-        "url": "https://www.amazon.in/s?k=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-29T11:12:03.895Z"
-      },
-      {
-        "retailerId": "flipkart",
-        "url": "https://www.flipkart.com/search?q=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-29T11:12:03.895Z"
-      },
-      {
-        "retailerId": "ajio",
-        "url": "https://www.ajio.com/search/?text=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-29T11:12:03.895Z"
-      },
-      {
-        "retailerId": "vnv",
-        "url": "https://www.vegnonveg.com/search?q=adidas%20Hyperboost%20Ephr%20Lt%20Brown",
-        "inStock": true,
-        "linkOnly": true,
-        "fetchedAt": "2026-11-29T11:12:03.895Z"
-      }
-    ]
-  },
-  {
     "id": "sk-adidas-anthony-edwards-3-marvel-ant-man-core-black-lucid-red-iron-metallic",
     "slug": "adidas-anthony-edwards-3-marvel-ant-man-core-black-lucid-red-iron-metallic",
     "brand": "adidas",
@@ -6328,6 +5802,537 @@
         "inStock": true,
         "linkOnly": true,
         "fetchedAt": "2026-12-05T11:18:12.802Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-jordan-air-jordan-10-retro-sacramento-black-metallic-silver-dark-concord",
+    "slug": "jordan-air-jordan-10-retro-sacramento-black-metallic-silver-dark-concord",
+    "brand": "Jordan",
+    "model": "Air Jordan 10 Retro Sacramento",
+    "colorway": "Black / Metallic Silver / Dark Concord",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/J10_03_side-lateral.png?v=1795770431",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/J10_05_top.png?v=1795770431",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/J10_01_front-3q.png?v=1795770431"
+    ],
+    "description": "Designed by Tinker Hatfield during MJ's first retirement, the AJ10 made its way onto the court when His Airness returned to the hardwood. Originally released in 1995 as part of the City Pack, this retro pair brings inspiration from Sacramen",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 18395,
+        "url": "https://www.superkicks.in/products/jordan-air-jordan-10-retro-sacramento-black-metallic-silver-dark-concord",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Air%20Jordan%2010%20Retro%20Sacramento%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-adidas-pw-adistar-jellyfish-carbon-cblack-carbon",
+    "slug": "adidas-pw-adistar-jellyfish-carbon-cblack-carbon",
+    "brand": "adidas",
+    "model": "Pw Adistar Jellyfish",
+    "colorway": "Carbon / Cblack / Carbon",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_a992109b-13a4-4f71-a750-e6b6995b6685.png?v=1794985713",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_cb07242b-da6f-4863-9f37-2220e608d2db.png?v=1794985713",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_530999b3-82c8-4c3f-97ca-097cdc063df9.png?v=1794985713"
+    ],
+    "description": "The Virginia Adistar Jellyfish by Pharrell evolves adidas Originals with sculptural clarity and everyday function. The upper, built from textiles and synthetics, offers lightweight structure with an architectural edge. Underfoot, a rubber o",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 29999,
+        "url": "https://www.superkicks.in/products/adidas-pw-adistar-jellyfish-carbon-cblack-carbon",
+        "inStock": true,
+        "sizes": [
+          "9"
+        ],
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20Pw%20Adistar%20Jellyfish%20Carbon",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-air-max-muse-satin-ridgerock-metallic-silver-ridgerock",
+    "slug": "nike-air-max-muse-satin-ridgerock-metallic-silver-ridgerock",
+    "brand": "Nike",
+    "model": "Air Max Muse Satin",
+    "colorway": "Ridgerock / Metallic Silver / Ridgerock",
+    "category": "Lifestyle",
+    "palette": [
+      "#9b9b94",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_828918f5-0d60-4339-a91d-21ddd756585a.png?v=1795522957",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_b95dd26b-6e2f-40cb-beac-9be11129a6e2.png?v=1795522957",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_eaf98368-7fd1-405a-8893-56d47ec44c30.png?v=1795522957"
+    ],
+    "description": "The Air Max Muse is a bold, futuristic addition to the Air Max family. Its exaggerated proportions, sleek finishes and unexpectedly high arch showcase the shoe’s namesake Air technology. Get ready. A new era of expression is here. Satin upp",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 14995,
+        "url": "https://www.superkicks.in/products/nike-air-max-muse-satin-ridgerock-metallic-silver-ridgerock",
+        "inStock": true,
+        "sizes": [
+          "4",
+          "5",
+          "6"
+        ],
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Max%20Muse%20Satin%20Ridgerock",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-asics-gel-kayano-14-carrier-grey-black",
+    "slug": "asics-gel-kayano-14-carrier-grey-black",
+    "brand": "Asics",
+    "model": "Gel-Kayano 14",
+    "colorway": "Carrier Grey / Black",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#9b9b94"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_b598af28-0330-4c77-9940-6da9ff140595.jpg?v=1788516574",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_7f4e7aa5-5c90-4062-b9d7-53b81c5bcd43.jpg?v=1788516575",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/6_efb8279b-3161-45d9-add7-93de19e1a66e.jpg?v=1788516574"
+    ],
+    "description": "The GEL-KAYANO™ 14 sneaker resurfaces with its late 2000s aesthetic as a nod to our storied GEL-KAYANO™ series. Reinterpreting the shoe's performance capabilities with updated materials and componentry, this version became the first iterati",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 13999,
+        "url": "https://www.superkicks.in/products/asics-gel-kayano-14-carrier-grey-black",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Asics%20Gel-Kayano%2014%20Carrier%20Grey",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Asics%20Gel-Kayano%2014%20Carrier%20Grey",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Asics%20Gel-Kayano%2014%20Carrier%20Grey",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Asics%20Gel-Kayano%2014%20Carrier%20Grey",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-nike-air-max-95-big-bubble-premium-black-canyon-purple-dk-smoke-grey",
+    "slug": "nike-air-max-95-big-bubble-premium-black-canyon-purple-dk-smoke-grey",
+    "brand": "Nike",
+    "model": "Air Max 95 Big Bubble Premium",
+    "colorway": "Black / Canyon Purple / Dk Smoke Grey",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#9b9b94",
+      "#6b4a8a"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/5_2438f387-fe8d-49f2-a9a8-84c7fedba217.png?v=1795500103",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_f76bfa83-edd5-4d41-8c0d-1350f1872a8f.png?v=1795500104",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_463bbfd4-4fc4-454a-9e49-f82693634641.png?v=1795500103"
+    ],
+    "description": "Bigger. Bouncier. Air. Staying true to the original human anatomy-inspired design, rippling layers of synthetic leather and airy mesh stack for a gradient look. The larger Max Air units in the heel and forefoot highlight the supremely cushi",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 16995,
+        "url": "https://www.superkicks.in/products/nike-air-max-95-big-bubble-premium-black-canyon-purple-dk-smoke-grey",
+        "inStock": true,
+        "sizes": [
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Nike%20Air%20Max%2095%20Big%20Bubble%20Premium%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-adidas-originals-d-o-n-issue-8-solar-turbo-core-black-gold-metallic",
+    "slug": "adidas-originals-d-o-n-issue-8-solar-turbo-core-black-gold-metallic",
+    "brand": "adidas",
+    "model": "D.O.N. Issue 8",
+    "colorway": "Solar Turbo / Core Black / Gold Metallic",
+    "category": "Basketball",
+    "palette": [
+      "#161616",
+      "#d9b441"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_67f0c4bf-4360-426d-aabb-319b5c5f8de1.png?v=1795439183",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_c9eaf2a4-4c03-43f7-ac0f-440a7a95e8de.png?v=1795439183",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_27d1564e-9f7f-4352-b069-391c4c6dc966.png?v=1795439183"
+    ],
+    "description": "The D.O.N. Issue 8 shoes are a bold statement in basketball footwear. Inspired by the energy of Donovan Mitchell, these shoes fuse comfort and style for athletes and fashion-lovers alike. They feature LightstrikePro technology, delivering l",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 11999,
+        "url": "https://www.superkicks.in/products/adidas-originals-d-o-n-issue-8-solar-turbo-core-black-gold-metallic",
+        "inStock": true,
+        "sizes": [
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "adidas",
+        "url": "https://www.adidas.co.in/search?q=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=adidas%20D.O.N.%20Issue%208%20Solar%20Turbo",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-converse-chuck-taylor-all-star-black-egret-black",
+    "slug": "converse-chuck-taylor-all-star-black-egret-black",
+    "brand": "Converse",
+    "model": "Chuck Taylor All Star",
+    "colorway": "Black / Egret / Black",
+    "category": "Lifestyle",
+    "palette": [
+      "#161616",
+      "#f4f1e9"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_9fa91f48-ee13-4359-a7d7-e6f770656835.png?v=1795438557",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/3_0ddfe9cb-4a64-4ca7-bec0-7e1ecfecedb2.png?v=1795438557",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_fc00fc2a-cf5a-4fcc-8f65-ab94fba722c7.png?v=1795438557"
+    ],
+    "description": "A Chuck that’s as black as night. A black canvas upper, contrasts silver charms that stand out like the stars and moon in the night sky. Style them your way with between laces for a monochromic or contrasting pallet. Canvas upper for that c",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 3999,
+        "mrp": 4999,
+        "url": "https://www.superkicks.in/products/converse-chuck-taylor-all-star-black-egret-black",
+        "inStock": true,
+        "sizes": [
+          "4"
+        ],
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Converse%20Chuck%20Taylor%20All%20Star%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Converse%20Chuck%20Taylor%20All%20Star%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Converse%20Chuck%20Taylor%20All%20Star%20Black",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      }
+    ]
+  },
+  {
+    "id": "sk-jordan-jordan-3-retro-santa-td-university-red-metallic-gold-white",
+    "slug": "jordan-jordan-3-retro-santa-td-university-red-metallic-gold-white",
+    "brand": "Jordan",
+    "model": "Jordan 3 Retro Santa (Td)",
+    "colorway": "University Red / Metallic Gold / White",
+    "category": "Lifestyle",
+    "palette": [
+      "#f4f1e9",
+      "#c2362f",
+      "#d9b441"
+    ],
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/4_7304fa95-e70c-40d6-a71c-73f5f1fb81f3.png?v=1795161454",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/2_3bd372c3-235f-4155-b691-047c5cb7a61e.png?v=1795161454",
+      "https://cdn.shopify.com/s/files/1/0659/0722/8923/files/1_b6e0ad35-257a-4ef1-bf0f-4d215ec8f3ed.png?v=1795161454"
+    ],
+    "description": "Suited up like Santa, the University Red upper comes with white and black highlights, while a gilded Jumpman on the heel ushers in the magical season. A plush boot-like lining wraps your feet like presents. Sneak a peek inside, the sockline",
+    "offers": [
+      {
+        "retailerId": "superkicks",
+        "price": 5695,
+        "url": "https://www.superkicks.in/products/jordan-jordan-3-retro-santa-td-university-red-metallic-gold-white",
+        "inStock": true,
+        "sizes": [
+          "7.5",
+          "8.5",
+          "9.5"
+        ],
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "nike",
+        "url": "https://www.nike.com/in/w?q=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "amazon",
+        "url": "https://www.amazon.in/s?k=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "flipkart",
+        "url": "https://www.flipkart.com/search?q=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "ajio",
+        "url": "https://www.ajio.com/search/?text=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
+      },
+      {
+        "retailerId": "vnv",
+        "url": "https://www.vegnonveg.com/search?q=Jordan%20Jordan%203%20Retro%20Santa%20(Td)%20University%20Red",
+        "inStock": true,
+        "linkOnly": true,
+        "fetchedAt": "2026-12-31T09:57:11.706Z"
       }
     ]
   }
